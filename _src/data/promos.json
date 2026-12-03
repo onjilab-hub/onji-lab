@@ -12,10 +12,22 @@
     "thumb": "assets/promo/class101.jpg"
   },
   {
+    "id": "polaris-nova",
+    "brand": "폴라리스오피스",
+    "title": "NOVA 출시 혜택 첫 달 70% 할인",
+    "until": "2026-12-15",
+    "code": "",
+    "link": "https://www.polarisoffice.com/ko/event/73?utm_source=instagram&utm_medium=influencer&utm_campaign=nova_2026&utm_content=onji",
+    "note": "새로워진 AI 에이전트 NOVA 출시 기념 혜택이에요. 월 결제는 첫 달 70%, 연 결제는 첫해 50% 할인이고, 연 결제하면 아이폰 18 Pro·에어팟 경품 추첨에도 응모할 수 있어요. 경품은 국내 연 결제 고객 한정이고 이벤트 페이지에서 따로 응모해야 해요.",
+    "date": "2026-12-03",
+    "label": "NOVA 70%",
+    "thumb": "assets/promo/polaris-nova.jpg"
+  },
+  {
     "id": "p1",
     "brand": "Dreamina",
     "title": "시댄스 2.5 첫달 409원",
-    "until": "",
+    "until": "2026-12-02",
     "code": "",
     "link": "https://dreamina.capcut.com/pricing/dreamina-seedance-price?utm_medium=social&utm_source=instagram&utm_campaign=onjilab&utm_content=dreaminaonly29cents",
     "note": "드리미나 Seedance 2.5 요금제 첫 달 할인 이벤트. 기간은 공식 사이트에서 확인하세요.",
