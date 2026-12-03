@@ -9,7 +9,8 @@
     "label": "CLASS101",
     "pin": 1,
     "direct": 1,
-    "thumb": "assets/promo/class101.jpg"
+    "thumb": "assets/promo/class101.jpg",
+    "status": "진행중"
   },
   {
     "id": "polaris-nova",

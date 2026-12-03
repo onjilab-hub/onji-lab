@@ -156,7 +156,7 @@ def build():
     items = [{"h": "guides/%s/" % g["slug"], "t": g["title"], "d": g["date"], "c": g["category"], "m": g.get("min", 0), "u": g.get("summary", ""),
               "r": g["ready"], "i": g.get("thumb", ""), "l": g["label"]} for g in guides if g["ready"]]
     items += [{"h": x["link"] if x.get("direct") else "promos/%s/" % x["id"], "x": 1 if x.get("direct") else 0, "pin": x.get("pin", 0), "t": "%s · %s" % (x["brand"], x["title"]), "d": x.get("date", ""), "c": PROMO_CAT, "m": 0, "u": x.get("note", ""),
-               "r": True, "i": x.get("thumb", ""), "l": x.get("label") or x["brand"], "p": 1, "e": x.get("until")} for x in promos]
+               "r": True, "i": x.get("thumb", ""), "l": x.get("label") or x["brand"], "p": 1, "e": x.get("until"), "b": x.get("status", "")} for x in promos]
     items.sort(key=lambda z: (z.get("pin", 0), z["d"]), reverse=True)
     for z in items:
         z["d"] = fmt_date(z["d"])
