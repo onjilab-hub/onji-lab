@@ -13,6 +13,19 @@
     "status": "진행중"
   },
   {
+    "id": "higgsfield-cashback",
+    "brand": "Higgsfield",
+    "title": "Seedance 2.5 최대 100% 캐시백",
+    "until": "2026-12-08T09:00",
+    "code": "",
+    "link": "https://higgsfield.ai/ko/mcp?utm_source=ig&utm_medium=social&utm_category=gr&utm_campaign=Higgsfield_x_Claude_%E2%80%94_Free_AI_Certifications%2C_SD_2.5_100%25_Cashback_-_IG&utm_creator=onji.lab&utm_platform_id=80614127095&utm_content_type=ps&utm_post=IGNyth&invite_code=higgsfield-x-claude-free-ai-certifications-sd-2-5-100-cashback-ig-onji-lab-IGNyth",
+    "note": "클로드에 힉스필드를 연결하고 Seedance 2.5로 영상을 만들면 쓴 크레딧을 최대 100% 돌려받아요. 기존·신규 구독자 모두 대상이고, 비율은 요금제마다 달라요(Plus 80%, Ultra 100%). 이번 주까지예요.",
+    "guide": "free-ai-courses",
+    "date": "2026-12-04",
+    "label": "Higgsfield 캐시백",
+    "thumb": "assets/promo/higgsfield-cashback.jpg"
+  },
+  {
     "id": "polaris-nova",
     "brand": "폴라리스오피스",
     "title": "NOVA 출시 혜택 첫 달 70% 할인",
