@@ -129,7 +129,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
 <main id="main"><article class="wrap art">
 <a class="back" href="../../">← 전체 목록</a>
-<p class="meta"><span class="cat">자동화</span><span>2026. 03. 26</span><span>4분</span></p>
+<p class="meta"><span class="cat">생산성</span><span>2026. 03. 26</span><span>4분</span></p>
 <h1>2026 GPT 프롬프트 세팅 템플릿</h1><p class="lead">ChatGPT 맞춤형 지침(상시 설정) 템플릿과 SNS 기획·스크립트·비즈니스 플랜용 상황별 프롬프트 3종.</p><p class="tools">사용 툴 · ChatGPT</p>
 <div class="body"><h2>시작 전에</h2>
 <p>이 템플릿은 내 상황에 맞게 커스텀해서 사용할 때 가장 효과적입니다. 각자의 직업, 상황, 목적이 다르니 아래 내용을 나에게 맞춰서 사용해보세요.</p>
@@ -236,7 +236,7 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-copy
   var t=e.target.closest("[data-copytext]");if(t)copy(t.getAttribute("data-copytext"))});
 var el=document.getElementById("data");if(!el)return;
 var D=JSON.parse(el.textContent),cat="",q="",PAGE=30,shown=PAGE,grid=document.getElementById("grid"),more=document.getElementById("more"),empty=document.getElementById("empty");
-var TONE={"AI 영상":"t1","AI 이미지":"t3","자동화":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
+var TONE={"AI 영상":"t1","AI 이미지":"t3","생산성":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
 function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function dl(e){if(e===undefined||e===null)return "";if(!e)return '<span class="dl">기한 미정</span>';var d=dd(e);return d<0?'<span class="dl end">마감</span>':'<span class="dl on">'+(d===0?"D-DAY":"D-"+d)+'</span>'}
 function card(g,n){var th=g.i?'<img src="'+esc(g.i)+'" alt="" width="76" height="76" decoding="async"'+(n<8?' fetchpriority="high"':' loading="lazy"')+'>':'<span class="lab '+(TONE[g.c]||"t1")+'">'+esc(g.l||g.c)+"</span>";

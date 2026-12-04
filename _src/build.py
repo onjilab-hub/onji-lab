@@ -10,7 +10,7 @@ DIST = os.path.dirname(ROOT)  # repo root (served by Vercel)
 ASSETS = os.path.join(DIST, "assets")
 IG = "https://www.instagram.com/onji.lab/"
 MAIL = "jinspringg@gmail.com"
-CATS = ["AI 영상", "AI 이미지", "자동화", "이커머스", "음성", "할인소식"]
+CATS = ["AI 영상", "AI 이미지", "생산성", "이커머스", "음성", "할인소식"]
 PROMO_CAT = "할인소식"
 
 def load(name):

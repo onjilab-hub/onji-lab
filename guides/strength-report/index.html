@@ -129,7 +129,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
 <main id="main"><article class="wrap art">
 <a class="back" href="../../">← 전체 목록</a>
-<p class="meta"><span class="cat">자동화</span><span>2026. 11. 17</span><span>4분</span></p>
+<p class="meta"><span class="cat">생산성</span><span>2026. 11. 17</span><span>4분</span></p>
 <h1>강약점 리포트 프롬프트</h1><p class="lead">지금까지의 대화와 메모리로 나만의 강점·약점 리포트를 받아보는 프롬프트.</p><p class="tools">사용 툴 · ChatGPT, Claude</p>
 <div class="body"><p>24년 10월, 샘 올트먼이 SNS에 공유하고, 많은 사람이 따라 했던 프롬프트가 있어요. <br />"지금까지 나눈 대화로 보면, 내가 모르는 나에 대해 하나 말해 줄 수 있어?" 인데요. <br /><br />26년 6월에는 챗GPT 메모리가 개편되면서, OpenAI 자체 평가로 사실 기억 정확도가 67.9%에서 82.8%로 올랐다고 합니다. 그럼 지금은 어떻게 나올까요?</p>
 <p>온지는 이 질문 바탕으로 [강약점 리포트] 프롬프트를 새로 만들어봤어요.<br />빠르게 나오고 결과도 꽤 흥미로우니 한 번 사용해보세요!</p>
@@ -177,7 +177,7 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-copy
   var t=e.target.closest("[data-copytext]");if(t)copy(t.getAttribute("data-copytext"))});
 var el=document.getElementById("data");if(!el)return;
 var D=JSON.parse(el.textContent),cat="",q="",PAGE=30,shown=PAGE,grid=document.getElementById("grid"),more=document.getElementById("more"),empty=document.getElementById("empty");
-var TONE={"AI 영상":"t1","AI 이미지":"t3","자동화":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
+var TONE={"AI 영상":"t1","AI 이미지":"t3","생산성":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
 function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function dl(e){if(e===undefined||e===null)return "";if(!e)return '<span class="dl">기한 미정</span>';var d=dd(e);return d<0?'<span class="dl end">마감</span>':'<span class="dl on">'+(d===0?"D-DAY":"D-"+d)+'</span>'}
 function card(g,n){var th=g.i?'<img src="'+esc(g.i)+'" alt="" width="76" height="76" decoding="async"'+(n<8?' fetchpriority="high"':' loading="lazy"')+'>':'<span class="lab '+(TONE[g.c]||"t1")+'">'+esc(g.l||g.c)+"</span>";
