@@ -11,9 +11,9 @@ tools: Claude 데스크톱 앱
 모두 Claude가 편집한 영상이에요. 앞 10초만 담았어요.
 
 <div class="vids">
-<figure><img src="@/ex1.gif" alt="" loading="lazy"><figcaption><b>1. 프롬프트 입력창으로 시작</b><br>화면 녹화 + 결과물 카드</figcaption></figure>
-<figure><img src="@/ex2.gif" alt="" loading="lazy"><figcaption><b>2. 결과물부터 보여주기</b><br>온지 영상 + 화면 녹화 창</figcaption></figure>
-<figure><img src="@/ex3.gif" alt="" loading="lazy"><figcaption><b>3. 장소 소개 (테스트본)</b><br>촬영본 + 장소 라벨</figcaption></figure>
+<figure><img src="@/ex1.webp" alt="" loading="lazy"><figcaption><b>1. 프롬프트 입력창으로 시작</b><br>화면 녹화 + 결과물 카드</figcaption></figure>
+<figure><img src="@/ex2.webp" alt="" loading="lazy"><figcaption><b>2. 결과물부터 보여주기</b><br>온지 영상 + 화면 녹화 창</figcaption></figure>
+<figure><img src="@/ex3.webp" alt="" loading="lazy"><figcaption><b>3. 장소 소개 (테스트본)</b><br>촬영본 + 장소 라벨</figcaption></figure>
 </div>
 
 ## ✅ 시작 전 준비물
@@ -92,7 +92,7 @@ tools: Claude 데스크톱 앱
 
 ## STEP 2. 내 스타일 가르치기
 
-<figure class="gvid"><img src="@/guide.gif" alt="" loading="lazy"><figcaption>편집 디자인 가이드 예시 (여행 테스트)</figcaption></figure>
+<figure class="gvid"><img src="@/guide.webp" alt="" loading="lazy"><figcaption>편집 디자인 가이드 예시 (여행 테스트)</figcaption></figure>
 
 처음 한 번만 하면 돼요. 아래 문장을 통째로 복사해서 보내세요. Claude가 내 스타일을 배우고 파일로 저장해 두어서, 다음부터는 다시 설명하지 않아도 돼요.
 
