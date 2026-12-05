@@ -90,9 +90,9 @@ tools: Claude 데스크톱 앱
 
 💡 설치는 인터넷 속도에 따라 10분 넘게 걸릴 수 있어요. 컴퓨터 빈 공간도 몇 GB 필요해요.
 
-<image source="placeholder" />
-
 ## STEP 2. 내 스타일 가르치기
+
+<figure class="gvid"><video src="@/guide.mp4" poster="@/guide.jpg" controls playsinline preload="none"></video><figcaption>편집 디자인 가이드 예시 (여행 테스트)</figcaption></figure>
 
 처음 한 번만 하면 돼요. 아래 문장을 통째로 복사해서 보내세요. Claude가 내 스타일을 배우고 파일로 저장해 두어서, 다음부터는 다시 설명하지 않아도 돼요.
 
