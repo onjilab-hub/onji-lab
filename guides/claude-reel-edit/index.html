@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 스타일대로 클로드로 릴스 편집: 입문 가이드 | onji.lab</title><meta name="description" content="따라 하고 싶은 영상을 한 번만 보여주면, Claude가 내 스타일대로 영상을 자르고 자막까지 넣어 줘요. 다음부터는 &quot;편집해줘&quot; 한 줄이면 돼요.">
+<meta property="og:title" content="내 스타일대로 클로드로 릴스 편집: 입문 가이드 | onji.lab"><meta property="og:description" content="따라 하고 싶은 영상을 한 번만 보여주면, Claude가 내 스타일대로 영상을 자르고 자막까지 넣어 줘요. 다음부터는 &quot;편집해줘&quot; 한 줄이면 돼요."><meta property="og:image" content="https://onji-lab.vercel.app/assets/profile.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>:root{--bg:#FFFFFF;--soft:#F6F5F2;--ink:#111111;--ink2:#3A3833;--mute:#8A867D;--hair:#E8E6E1;--butter:#F2E4BC;--butter-ink:#5E4A12;--forest:#3B4A3A;--forest-soft:#E3EBE1;--hot:#FBE2DE;--hot-ink:#B4321F;
+--font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:10}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.topin{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:900;font-size:19px;text-decoration:none;letter-spacing:-.02em}
+.tr{display:flex;gap:6px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:7px 12px;color:var(--ink);background:#fff}
+.pill svg{width:15px;height:15px}.pill.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.pill:hover{border-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14px;font-weight:600;border:1px solid var(--hair);background:#fff;color:var(--ink);border-radius:999px;padding:9px 18px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn:focus-visible,.tile:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+/* 1면 */
+.hero{padding:40px 24px 22px}
+.hero h1{margin:0;font-size:clamp(32px,6vw,54px);line-height:1.15;letter-spacing:-.04em;font-weight:900}
+.prof{display:flex;align-items:center;gap:12px;margin-top:18px}
+.prof img{flex:0 0 auto;border-radius:50%;border:1px solid var(--hair)}
+.prof b{display:flex;align-items:center;gap:8px;font-size:15px}.prof p{margin:2px 0 0;font-size:14.5px;color:var(--ink2);line-height:1.45}
+.live{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;letter-spacing:.05em;color:var(--ink2);border:1px solid var(--hair);border-radius:999px;padding:2px 8px}
+.live i{width:6px;height:6px;border-radius:50%;background:#2E9E5B}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{font:inherit;font-size:13.5px;font-weight:700;background:#fff;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink);white-space:nowrap}
+.tile span{font-weight:600;color:var(--mute);font-size:12px;margin-left:2px}
+.tile:hover{border-color:var(--ink)}
+.tile[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}.tile[aria-pressed="true"] span{color:#BDB9B0}
+.bar{display:flex;align-items:center;gap:12px;margin:14px 0 14px}
+
+.search{flex:1 1 auto;max-width:420px}.search input{width:100%;font:inherit;font-size:15px;padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:#fff;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:10px 14px 10px 10px;min-height:96px}
+a.card:hover{border-color:var(--ink)}
+.thumb{position:relative;flex:0 0 76px;width:76px;height:76px;border-radius:12px;overflow:hidden;background:var(--soft)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .lab{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:6px;text-align:center;font-weight:900;font-size:11px;letter-spacing:-.03em;line-height:1.2;word-break:keep-all;overflow-wrap:normal}
+.t1{background:#F2E4BC;color:#5E4A12}.t2{background:#E3EBE1;color:#2F3D2E}.t3{background:#E6E4F2;color:#38335E}.t4{background:#F7E3D7;color:#6B3417}.t5{background:#DFEDF2;color:#1F4A57}.t6{background:#FBE2DE;color:#8E2A1B}
+.ctxt{flex:1;min-width:0}
+.cm{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--mute);margin:0 0 3px}.cm .cat{color:var(--forest);font-weight:700}
+.soonb{font-size:11px;font-weight:700;color:var(--butter-ink);background:var(--butter);padding:0 7px;border-radius:999px}
+.ct{margin:0;font-size:15.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chev{flex:0 0 auto;color:#B8B4AA;font-size:18px}
+.card.soon .ct{color:var(--ink2)}
+.more{display:flex;margin:34px auto 0}
+.empty{color:var(--mute);padding:24px 0}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--forest-soft);color:var(--forest)}.tag.hot{background:var(--hot);color:var(--hot-ink)}
+/* 상세 */
+.art{padding-top:30px;padding-bottom:40px;max-width:760px}
+.back{font-size:14px;color:var(--mute);text-decoration:none}.back:hover{color:var(--ink)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:20px 0 8px}.meta .cat{color:var(--forest);font-weight:700}
+.art h1{margin:0;font-size:clamp(26px,4.4vw,36px);line-height:1.3;letter-spacing:-.03em}
+.lead{font-size:17.5px;color:var(--ink2);margin:12px 0 0}
+.tools{font-size:14px;color:var(--mute);margin:10px 0 0}
+.promo-mini{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:6px 14px 6px 8px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}.acts.big{margin-top:24px}
+.codebox{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px dashed var(--ink2);border-radius:12px;padding:8px 8px 8px 14px;margin:18px 0 0}
+.codebox code{flex:1;font-size:17px;font-weight:700;letter-spacing:.04em}
+.body{margin-top:28px;border-top:1px solid var(--hair);padding-top:8px;font-size:16.5px;line-height:1.8}
+.body h2{font-size:22px;margin:44px 0 12px;letter-spacing:-.02em;line-height:1.4}
+.body h3{font-size:18px;margin:28px 0 8px}
+.body p{margin:12px 0}.body ol,.body ul{padding-left:22px}.body li{margin:6px 0}
+.body table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0;border:1px solid var(--hair);border-radius:12px;overflow:hidden}
+.body th,.body td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--hair);vertical-align:top}.body th{background:var(--soft);font-weight:700}
+.callout{background:#FBF5E3;border:1px solid #F0E3BC;color:#3F3212;border-radius:16px;padding:14px 18px;margin:18px 0}.callout p{margin:4px 0}
+.code{position:relative;margin:14px 0}
+.code pre{margin:0;background:#1F211E;color:#EDEBE4;border-radius:14px;padding:18px;overflow-x:auto;font-size:14px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.code code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.copy{position:absolute;top:10px;right:10px;font:inherit;font-size:12.5px;font-weight:700;background:var(--butter);color:#3F3212;border:0;border-radius:999px;padding:5px 12px;cursor:pointer}
+.toggle{border:1px solid var(--hair);border-radius:14px;margin:16px 0;padding:0 16px}
+.toggle summary{cursor:pointer;font-weight:700;padding:14px 0}.toggle[open] summary{border-bottom:1px solid var(--hair)}
+.tbody{padding-bottom:8px}
+figure{margin:18px 0}figure img{max-width:100%;border-radius:12px;border:1px solid var(--hair)}
+figure.ph{height:180px;border:1px dashed #D5D1C7;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px;background:var(--soft)}
+.endcta{margin-top:48px;background:var(--soft);border-radius:20px;padding:20px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.endcta img{border-radius:50%}.endcta p{margin:0;flex:1;min-width:200px}.endcta span{font-size:13.5px;color:var(--mute)}
+.foot{margin-top:72px;border-top:1px solid var(--hair);padding:26px 0 40px;font-size:14px;color:var(--mute)}
+.fin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot p{margin:3px 0}.fl{color:var(--ink);font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:20}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.grid{grid-template-columns:1fr}}
+@media (max-width:640px){.wrap{padding:0 16px}.topin{height:56px}.hero{padding:26px 16px 16px}.hero h1{font-size:30px}
+.tiles{gap:5px}.tile{font-size:12.5px;padding:5px 10px}.tile span{font-size:11px}
+.grid{grid-template-columns:1fr;gap:8px}.card{min-height:80px;padding:8px 12px 8px 8px;gap:12px}.thumb{flex-basis:64px;width:64px;height:64px}.ct{font-size:15px}
+.search{max-width:none}.pill{padding:6px 10px;font-size:12.5px}}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;text-align:center}
+.body .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.body .pair img{width:100%;height:auto;border-radius:12px;border:1px solid var(--hair);margin:0}
+
+.dl{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.dl.hot{background:var(--hot);color:var(--hot-ink)}.dl.on{background:#e6f6ec;color:#1f8a4c}
+.dl.end{background:#eee;color:#999;text-decoration:line-through}
+.meta .dl{font-size:13px}.codelab{font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+.pill.mail .pm{letter-spacing:-.01em}
+@media(max-width:400px){.pill.mail{padding:6px 9px;font-size:12px}.pill.mail svg{width:13px;height:13px}.pill.dark{padding:6px 9px;font-size:12px}}
+.pill{white-space:nowrap}.logo{white-space:nowrap}.pill.ig .igi{display:none}
+@media(max-width:380px){.pill.ig .it,.pill.ig .arr{display:none}.pill.ig .igi{display:block;width:16px;height:16px}.pill.ig{padding:6px 8px}}
+.mmenu{position:absolute;z-index:50;background:#fff;border:1px solid var(--hair);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.14);padding:6px;display:flex;flex-direction:column;min-width:150px}
+.mmenu button,.mmenu a{appearance:none;border:0;background:none;font:inherit;text-align:left;text-decoration:none;cursor:pointer;padding:11px 14px;border-radius:10px;font-size:14px;font-weight:700;color:var(--ink)}
+.mmenu button:hover,.mmenu a:hover{background:#F3EFE4}
+.mtoast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:60;transition:opacity .4s}.mtoast.out{opacity:0}
+button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flink{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.pill.mail,.flink,.mmenu a{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.collab{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--butter);border-radius:18px;padding:18px 20px}
+.collab b{display:block;font-size:17px;letter-spacing:-.01em}.collab p{margin:2px 0 6px;font-size:14px;color:var(--ink2)}
+.collab .cmail{font-weight:800;font-size:15px;color:var(--butter-ink)}
+.cbtns{display:flex;gap:8px;flex-shrink:0}
+.cbtn{appearance:none;font-family:inherit;font-size:14px;font-weight:800;border-radius:999px;padding:11px 16px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.cbtn.dark{background:var(--ink);color:#fff}
+@media(max-width:560px){.collab{flex-direction:column;align-items:stretch;padding:16px}.cbtns .cbtn{flex:1;text-align:center}}
+.mm-h{font-size:12px;color:var(--mute);padding:8px 14px 4px;font-weight:600}
+.pill.ig .it,.pill.ig .arr{display:none}.pill.ig .igi{display:block;width:17px;height:17px}.pill.ig{padding:7px;border-radius:50%}
+
+.hero .lead2{margin:8px 0 0;font-size:15.5px;color:var(--ink2)}
+.pl{display:flex;align-items:center;gap:7px;margin-top:3px;font-size:14.5px;color:var(--ink2);white-space:nowrap}
+.pl button{appearance:none;border:0;background:none;padding:0;font:inherit;font-weight:700;cursor:pointer;color:#1D6CE0;text-decoration:underline;text-underline-offset:3px;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+@media(min-width:700px){.hero .lead2{font-size:17px;margin-top:10px}}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 22px}.vids figure{margin:0}.vids video{width:100%;aspect-ratio:9/16;border-radius:12px;display:block;background:#000;object-fit:cover}.vids figcaption{font-size:13px;line-height:1.45;margin-top:6px;color:#555}
+</style></head><body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap topin"><a class="logo" href="../../">onji.lab</a>
+<div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
+<main id="main"><article class="wrap art">
+<a class="back" href="../../">← 전체 목록</a>
+<p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 05</span><span>12분</span></p>
+<h1>내 스타일대로 클로드로 릴스 편집: 입문 가이드</h1><p class="lead">따라 하고 싶은 영상을 한 번만 보여주면, Claude가 내 스타일대로 영상을 자르고 자막까지 넣어 줘요. 다음부터는 &quot;편집해줘&quot; 한 줄이면 돼요.</p><p class="tools">사용 툴 · Claude 데스크톱 앱</p>
+<div class="body"><aside class="callout">
+<p><b>세팅하기 → 영상 보여주기 → "편집해줘" → 완성 영상</b></p>
+</aside>
+<h2>🎬 이 가이드대로 편집한 예시</h2>
+<p>모두 Claude가 편집한 영상이에요. 앞 10초만 담았어요.</p>
+<div class="vids">
+<figure><video src="../../assets/g/claude-reel-edit/ex1.mp4" poster="../../assets/g/claude-reel-edit/ex1.jpg" controls playsinline preload="none"></video><figcaption><b>1. 프롬프트 입력 훅</b><br>화면 녹화 + 결과물 카드</figcaption></figure>
+<figure><video src="../../assets/g/claude-reel-edit/ex2.mp4" poster="../../assets/g/claude-reel-edit/ex2.jpg" controls playsinline preload="none"></video><figcaption><b>2. 노트북 작업 훅</b><br>온지 영상 + 화면 녹화 창</figcaption></figure>
+<figure><video src="../../assets/g/claude-reel-edit/ex3.mp4" poster="../../assets/g/claude-reel-edit/ex3.jpg" controls playsinline preload="none"></video><figcaption><b>3. 장소 소개</b><br>촬영본 + 장소 라벨</figcaption></figure>
+</div>
+
+<h2>✅ 시작 전 준비물</h2>
+<ul>
+<li>Claude 데스크톱 앱 (유료 플랜)</li>
+<li>따라 하고 싶은 완성 영상 1~3개. 내가 만든 영상이 제일 좋아요.</li>
+<li>편집할 촬영 영상</li>
+<li>자막에 쓸 폰트 파일, 자주 쓰는 효과음 파일</li>
+<li>컴퓨터 빈 공간 4GB</li>
+</ul>
+<h2>✅ 순서 한눈에 보기</h2>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th>할 일</th>
+<th>언제</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>STEP 1</td>
+<td>처음 세팅하기</td>
+<td>처음 한 번</td>
+</tr>
+<tr>
+<td>STEP 2</td>
+<td>내 스타일 가르치기</td>
+<td>처음 한 번</td>
+</tr>
+<tr>
+<td>STEP 3</td>
+<td>편집 맡기기</td>
+<td>영상마다</td>
+</tr>
+<tr>
+<td>STEP 4</td>
+<td>말로 고치기</td>
+<td>필요할 때</td>
+</tr>
+</tbody>
+</table>
+<h2>STEP 1. 처음 세팅하기</h2>
+<p>처음 한 번만 해요. 앱을 깔고, 폴더를 열고, 문장 하나만 보내면 끝나요.</p>
+<ol>
+<li><a href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a>에서 Claude 앱을 받아 설치하고 로그인해요. 유료 플랜이어야 해요.</li>
+<li>바탕화면에 새 폴더를 하나 만들어요. 이름은 자유예요. 예: <code>클로드편집</code></li>
+<li>Claude 앱 위쪽의 <b>Code</b> 탭을 누르고, 폴더 선택에서 방금 만든 폴더를 골라요.</li>
+<li>실행 위치가 <b>이 컴퓨터</b>인지 확인해요.</li>
+<li>아래 문장을 통째로 복사해서 보내요.</li>
+</ol>
+<p>💡 Windows라면 Git이라는 프로그램이 먼저 있어야 해요. Code 탭에 들어갔는데, 아예 들어가지지 않고 Git이 필요하다는 안내가 뜨면 <a href="https://git-scm.com/downloads/win" target="_blank" rel="noopener">git-scm.com/downloads/win</a>에서 받아 설치하고(계속 <b>Next</b>만 눌러도 돼요), Claude 앱을 껐다 켜요.</p>
+<p>📋 세팅할 때 보내는 프롬프트</p>
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>나는 개발쪽을 잘 모르는 초보야. 어려운 말 없이 한 번에 하나씩 안내해줘.
+이 폴더에서 릴스 편집을 하려고 해. 처음 세팅을 도와줘.
+
+1. 이 폴더 안에 아래 폴더를 만들어줘.
+   - 레퍼런스: 따라 하고 싶은 완성 영상
+   - 촬영본: 편집할 영상
+   - 결과물: 완성 영상이 저장될 곳
+   - 폰트: 자막에 쓸 폰트 파일
+   - 효과음: 편집에 쓸 효과음 파일
+2. 내 컴퓨터가 Mac인지 Windows인지 확인하고, 아래 프로그램이 있는지 확인해줘.
+   - 영상 편집 프로그램(FFmpeg)
+   - 자막과 그래픽을 그리는 프로그램(Python, Pillow, numpy)
+   - 말을 글자로 바꾸는 프로그램: 먼저 나에게 '대본을 쓰고 녹음하는지, 대본 없이 말하는지' 물어봐줘.
+     대본이 있으면 sherpa-onnx(자막이 말과 딱 맞는 시간에 나와), 없으면 Whisper(받아쓰기가 정확해)로 골라줘.
+3. 없으면 무엇을 깔지, 용량과 걸리는 시간을 알려주고 내 허락을 받아서 설치해줘.
+4. 비밀번호가 필요하면 멈추고, 내가 어디에 무엇을 입력하면 되는지 알려줘.
+5. 다 끝나면 짧게 테스트하고 '준비 완료'라고 알려줘. 설치한 프로그램은 CLAUDE.md에 적어두고, 각 폴더에 무엇을 넣으면 되는지 표로 정리해줘.
+</code></pre></div>
+<p>보낸 다음에는 Claude가 묻는 말에 답만 하면 돼요.</p>
+<ol>
+<li>"설치해도 될까요?"라고 물으면 <code>응, 설치해줘</code>라고 답해요.</li>
+<li>허용 창이 뜨면 <b>허용</b>을 눌러요.</li>
+<li>비밀번호를 물으면 컴퓨터에 로그인할 때 쓰는 비밀번호를 직접 입력해요. 입력해도 화면에 글자가 안 보이는 게 정상이에요.</li>
+<li>'준비 완료'가 나오면 성공이에요.</li>
+</ol>
+<p>이제 만들어진 폴더에 영상을 넣어요.</p>
+<table>
+<thead>
+<tr>
+<th>폴더</th>
+<th>넣을 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>레퍼런스</td>
+<td>따라 하고 싶은 완성 영상 1~3개 (필수)</td>
+</tr>
+<tr>
+<td>촬영본</td>
+<td>편집할 영상 (필수)</td>
+</tr>
+<tr>
+<td>결과물</td>
+<td>비워 두기. 완성 영상이 여기에 생겨요.</td>
+</tr>
+<tr>
+<td>폰트</td>
+<td>자막에 쓰는 폰트 파일 (필수). 없으면 자막 글씨가 원하는 모양으로 안 나와요.</td>
+</tr>
+<tr>
+<td>효과음</td>
+<td>자주 쓰는 효과음, 배경음악 (필수). 없으면 Claude가 소리를 만들어 넣어서 느낌이 달라져요.</td>
+</tr>
+</tbody>
+</table>
+<p>💡 레퍼런스에는 느낌이 비슷한 영상만 넣어요. 다른 느낌을 섞으면 Claude가 헷갈려요.</p>
+<p>💡 효과음 파일은 이름만 봐도 어떤 소리인지 알게 지어 주세요. 예: <code>띵.mp3</code>, <code>휙.mp3</code>. Claude는 소리를 직접 듣지 못해서 이름을 보고 골라요.</p>
+<p>💡 설치는 인터넷 속도에 따라 10분 넘게 걸릴 수 있어요. 컴퓨터 빈 공간도 몇 GB 필요해요.</p>
+<figure class="ph"><span>스크린샷 자리</span></figure>
+
+<h2>STEP 2. 내 스타일 가르치기</h2>
+<p>처음 한 번만 하면 돼요. 아래 문장을 통째로 복사해서 보내세요. Claude가 내 스타일을 배우고 파일로 저장해 두어서, 다음부터는 다시 설명하지 않아도 돼요.</p>
+<p>📋 처음 한 번 보내는 문장</p>
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>이 폴더에서 릴스 편집을 맡기려고 해. 어려운 말 없이 안내해줘.
+레퍼런스 폴더의 영상을 분석해서, 앞으로 모든 편집의 기준이 될 '편집 규칙'을 만들어줘. 원본은 건드리지 마.
+
+[분석 방법]
+- 영상을 0.5초 간격으로 캡처해서 직접 보고, 위치·크기·색은 픽셀로 재서 숫자로 적어줘.
+- 장면이 바뀌는 시각, 말이 끊기는 구간, 소리 크기도 측정해줘.
+- 레퍼런스가 여러 개면 공통점만 규칙으로 쓰고, 영상마다 다른 점은 따로 알려줘.
+- 영상만 보고 확실히 알 수 없는 것(폰트 이름 등)은 '추정'이라고 표시해줘.
+- 남이 만든 영상이면 배치, 리듬, 색감만 배우고 로고, 캐릭터, 음악은 따라 하지 마.
+- 더 비슷하게 만들려면 추가 프로그램이 필요하다면 이유와 용량을 알려주고 물어봐줘.
+
+[편집 규칙에 넣을 항목]
+1. 화면: 크기, 프레임 수, 전체 길이
+2. 자막: 폰트(폰트 폴더에 파일이 있으면 그 파일), 글자 크기(px), 글자색과 박스색(RGB), 박스 높이와 여백, 화면 위치(y), 한 줄 최대 글자 수, 줄 수, 문장부호, 바뀌는 타이밍
+3. 강조 자막: 어떤 말을 강조하는지, 색·크기·모양
+4. 장면 종류별 화면 구성: 인물, 화면 녹화, 결과물 같은 장면마다 배치와 자막 위치
+5. 첫 3초(훅): 무엇이 어떤 순서로 나오는지
+6. 컷과 호흡: 평균 컷 길이, 말 사이 쉼을 몇 초로 줄이는지
+7. 줌·화면 이동·전환: 언제, 얼마나, 몇 초 동안
+8. 소리: 효과음을 쓰는 순간과 종류(효과음 폴더 파일과 짝지어서), 배경음악 크기
+9. 마무리: 마지막 몇 초를 어떻게 끝내는지
+10. 하지 않는 것: 레퍼런스에 없는 효과, 피해야 할 것
+
+[기본 규칙도 같이 넣어줘]
+- 원본은 수정하지 않는다. 결과는 결과물 폴더에 새 파일로 만들고, 이전 파일은 지우지 않는다.
+- 컷은 소리가 끊기는 곳을 기준으로 자른다.
+- 화면은 세로 1080x1920. 자막과 얼굴은 위 120px, 아래 360px, 오른쪽 160px을 피한다.
+- 최종 소리 크기는 -14 LUFS로 맞춘다.
+- 편집 전에 편집 계획(구간, 자막, 화면, 효과음)을 표로 먼저 보여준다. 말을 빼야 하면 먼저 물어본다.
+- 다 만들면 화면을 직접 확인해서 자막이 가려지거나 개인정보가 보이지 않는지 본다.
+
+[저장]
+- 편집규칙.md 파일로 저장하고, CLAUDE.md에는 '편집할 때는 항상 편집규칙.md를 먼저 읽는다'고 적어줘.
+- 내가 한눈에 볼 수 있게 편집규칙.md를 한 장짜리 '편집 디자인 가이드' 이미지(편집디자인가이드.png)로도 만들어줘. 훅, 장면별 화면 배치, 자막 크기·위치·색과 글꼴, 컷과 전환, 소리, 하는 것과 안 하는 것을 실제 크기 예시 화면과 함께 보여줘. 규칙에 없는 내용은 지어내지 말고 '미정'으로 표시해줘.
+- 편집규칙.md가 바뀌면 디자인 가이드도 같이 다시 만든다고 CLAUDE.md에 적어줘.
+
+[확인]
+- 규칙대로 만든 샘플 화면 3장(첫 3초, 중간, 마무리)을 레퍼런스의 같은 장면과 나란히 보여줘.
+- 규칙을 쉬운 말 5줄로 요약해줘.
+- 레퍼런스만으로 정하지 못한 항목은 목록으로 물어봐줘.
+</code></pre></div>
+<p>보낸 다음에는 Claude가 묻는 말에 답만 하면 돼요.</p>
+<ol>
+<li>Claude가 레퍼런스 영상을 잘게 캡처해서 자막 크기, 색, 위치, 컷 길이를 숫자로 재요. 몇 분 걸려요.</li>
+<li>허용 창이 뜨면 <b>허용</b>을 눌러요.</li>
+<li>샘플 화면 3장(첫 3초, 중간, 마무리)이 레퍼런스와 나란히 나와요. 비슷하면 성공이에요.</li>
+<li>Claude가 물어보는 항목(예: 강조색, 효과음 자리)에 짧게 답하면 편집규칙.md가 완성돼요.</li>
+<li>편집규칙.md와 함께 한눈에 보는 편집 디자인 가이드(편집디자인가이드.png)가 생겨요. 내 스타일이 맞게 정리됐는지 이 그림으로 확인해요.</li>
+</ol>
+<p>💡 샘플이 다르게 생겼으면 보이는 대로 말해요. 예: <code>자막이 더 굵고 커야 해. 고쳐서 다시 보여줘.</code></p>
+<p>💡 처음 만든 편집 규칙은 초안이에요. STEP 4에서 고칠 때마다 조금씩 내 스타일에 맞게 채워져요.</p>
+<figure class="ph"><span>스크린샷 자리</span></figure>
+
+<h2>STEP 3. 편집 맡기기</h2>
+<p>이제부터는 영상마다 이 두 줄만 보내면 돼요.</p>
+<p>📋 영상마다 보내는 문장</p>
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>촬영본 폴더의 영상을 편집 규칙대로 편집해줘.
+자막 목록을 먼저 보여주고, 내가 좋다고 하면 만들어줘.
+</code></pre></div>
+<ol>
+<li>자막 목록이 나오면 틀린 글자가 있는지 봐요. 숫자, 영어, 이름이 자주 틀려요.</li>
+<li>틀린 곳은 <code>3번 '클러드'를 '클로드'로 고쳐줘</code>처럼 말해요.</li>
+<li>다 맞으면 <code>좋아, 만들어줘</code>라고 보내요.</li>
+<li><code>결과물</code> 폴더에 생긴 영상을 열어 봐요.</li>
+</ol>
+<p>💡 완성 영상은 꼭 소리를 켜고 끝까지 봐요. Claude는 소리를 직접 듣지 못해요.</p>
+<figure class="ph"><span>스크린샷 자리</span></figure>
+
+<h2>STEP 4. 말로 고치기</h2>
+<p>마음에 안 드는 곳은 본 대로 말하면 돼요. 그 장면을 캡처해서 같이 보내면 더 정확해요.</p>
+<table>
+<thead>
+<tr>
+<th>고치고 싶은 것</th>
+<th>보낼 문장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>자막이 커요</td>
+<td>자막을 조금 작게 해줘.</td>
+</tr>
+<tr>
+<td>말끝이 잘렸어요</td>
+<td>12초쯤 말끝이 잘렸어. 뒤를 조금 늘려줘.</td>
+</tr>
+<tr>
+<td>너무 빨라요</td>
+<td>문장 사이에 숨 쉴 틈을 조금 남겨줘.</td>
+</tr>
+<tr>
+<td>강조하고 싶어요</td>
+<td>'무료'라는 단어만 노란색으로 해줘.</td>
+</tr>
+</tbody>
+</table>
+<p><b>다 고친 뒤에는 편집 규칙을 업데이트해요.</b> 이 한 번이 제일 중요해요. 오늘 고친 것이 다음 영상부터 처음부터 반영돼요.</p>
+<p>📋 다 고친 뒤 보내는 문장</p>
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>이번 영상에서 내가 고쳐 달라고 한 것을 모두 정리해줘.
+그중 다음 영상에도 계속 쓸 것만 골라서 편집 규칙(편집규칙.md)에 업데이트해줘.
+이번 영상에만 해당하는 수정은 넣지 마.
+무엇을 바꿨는지 목록으로 보여주고, 편집 디자인 가이드도 다시 만들어줘.
+</code></pre></div>
+<p>💡 목록을 보고 빼고 싶은 게 있으면 <code>2번은 빼줘</code>처럼 말해요. 두세 편만 이렇게 하면 고칠 곳이 눈에 띄게 줄어요.</p>
+<h2>⚠️ 알아두기</h2>
+<ul>
+<li>처음 한 번은 준비하는 데 시간이 걸려요.</li>
+<li>폰트와 효과가 레퍼런스와 똑같이 나오지는 않아요.</li>
+<li>자막 오타는 내가 직접 봐야 해요.</li>
+<li>처음 두세 편은 고칠 곳이 많아요. 고칠수록 줄어들어요.</li>
+</ul>
+<h2>막혔을 때</h2>
+<table>
+<thead>
+<tr>
+<th>이럴 때</th>
+<th>보낼 문장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설치가 멈췄어요</td>
+<td>어디서 멈췄는지 쉬운 말로 알려주고, 내가 할 일을 하나씩 알려줘.</td>
+</tr>
+<tr>
+<td>하지 않은 말이 자막에 있어요</td>
+<td>5번 자막은 내가 한 말이 아니야. 지워줘.</td>
+</tr>
+<tr>
+<td>소리와 입 모양이 안 맞아요</td>
+<td>소리와 화면이 어긋나. 촬영본을 먼저 변환한 다음 다시 편집해줘.</td>
+</tr>
+<tr>
+<td>자막이 인스타 버튼에 가려요</td>
+<td>(내 폰 화면 캡처와 함께) 이 화면에 맞춰 자막 위치를 다시 잡아줘.</td>
+</tr>
+<tr>
+<td>그 밖의 문제</td>
+<td>(화면 캡처와 함께) 이게 왜 이래? 쉬운 말로 알려줘.</td>
+</tr>
+</tbody>
+</table>
+<h2>더 해보고 싶다면</h2>
+<p>기본 편집이 익숙해진 다음에 하나씩 해보세요.</p>
+<table>
+<thead>
+<tr>
+<th>하고 싶은 것</th>
+<th>보낼 문장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>캡컷에서 마무리하기</td>
+<td>자막은 영상에 넣지 말고, 자른 영상과 자막 파일(srt)을 따로 만들어줘.</td>
+</tr>
+<tr>
+<td>화면 녹화를 위에 얹기</td>
+<td>(<code>소스</code> 폴더를 만들어 녹화 파일을 넣고) 앱 얘기를 할 때 소스 폴더의 화면 녹화를 위에 올려줘.</td>
+</tr>
+<tr>
+<td>움직이는 자막 넣기</td>
+<td>레퍼런스처럼 움직이는 자막을 넣고 싶어. 필요한 프로그램을 알려주고, 내 허락을 받고 설치해줘.</td>
+</tr>
+<tr>
+<td>내가 고친 영상으로 다시 가르치기</td>
+<td>(<code>결과물</code> 폴더에 <code>최종.mp4</code>를 넣고) 네가 만든 영상과 최종.mp4를 비교해서, 내가 바꾼 것 중 계속 쓸 것만 편집 규칙에 적어줘.</td>
+</tr>
+</tbody>
+</table>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 계정이 여러 개라 스타일이 달라요. 편집 규칙도 따로 만들어야 하나요?</b></p>
+<p>A. 네, 계정마다 폴더를 따로 만드세요. 예를 들어 <code>릴스편집_AI계정</code>, <code>릴스편집_여행계정</code>처럼요. 폴더마다 STEP 1~2를 한 번씩 하면 각 폴더에 그 계정의 편집 규칙이 생겨요. 편집할 때는 Code 탭에서 해당 계정 폴더만 열면 돼요. 폰트, 효과음, 촬영본도 섞이지 않아요.</p>
+<p><b>처음 한 번만 가르쳐 두면, 편집은 "편집해줘" 한 줄로 시작돼요.</b></p></div>
+<div class="endcta"><img src="../../assets/profile.jpg" alt="" width="52" height="52"><p><b>더 많은 AI 활용팁은 인스타그램에서 먼저 올라와요.</b><br><span>협업 문의 <button type="button" class="flink" data-mail="jinspringg@gmail.com">jinspringg@gmail.com</button></span></p><a class="btn light" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener">@onji.lab 팔로우</a></div>
+</article></main>
+<footer class="foot"><div class="wrap fin"><div><p class="fl">onji.lab · AI 활용팁 아카이브</p><p>협업·문의 <button type="button" class="flink" data-mail="jinspringg@gmail.com">jinspringg@gmail.com</button></p></div><p><a href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener">Instagram @onji.lab</a> · <a href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener">YouTube</a> · © 2026</p></div></footer>
+<script>function dd(s){return Math.floor((new Date(s.indexOf("T")>0?s+":00+09:00":s+"T23:59:59+09:00")-new Date())/864e5)}
+(function(){
+function toast(t){var e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(function(){e.remove()},1600)}
+function copy(text){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){toast("복사했어요")},function(){toast("길게 눌러 직접 복사해주세요")})}else toast("길게 눌러 직접 복사해주세요")}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(b){var c=b.parentNode.querySelector("code");if(c)copy(c.textContent.replace(/\n$/,""));return}
+  var t=e.target.closest("[data-copytext]");if(t)copy(t.getAttribute("data-copytext"))});
+var el=document.getElementById("data");if(!el)return;
+var D=JSON.parse(el.textContent),cat="",q="",PAGE=30,shown=PAGE,grid=document.getElementById("grid"),more=document.getElementById("more"),empty=document.getElementById("empty");
+var TONE={"AI 영상":"t1","AI 이미지":"t3","생산성":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function dl(e){if(e===undefined||e===null)return "";if(!e)return '<span class="dl">기한 미정</span>';var d=dd(e);return d<0?'<span class="dl end">마감</span>':'<span class="dl on">'+(d===0?"D-DAY":"D-"+d)+'</span>'}
+function card(g,n){var th=g.i?'<img src="'+esc(g.i)+'" alt="" width="76" height="76" decoding="async"'+(n<8?' fetchpriority="high"':' loading="lazy"')+'>':'<span class="lab '+(TONE[g.c]||"t1")+'">'+esc(g.l||g.c)+"</span>";
+  var inner='<div class="thumb">'+th+'</div><div class="ctxt"><div class="cm"><span class="cat">'+esc(g.c)+"</span><span>"+esc(g.d)+"</span>"+(g.r?"":'<span class="soonb">옮기는 중</span>')+(g.b?'<span class="dl on">'+esc(g.b)+'</span>':dl(g.e))+'</div><p class="ct">'+esc(g.t)+'</p></div>'+(g.r?'<span class="chev" aria-hidden="true">›</span>':"");
+  return g.r?'<a class="card" href="'+esc(g.h)+'"'+(g.x?' target="_blank" rel="noopener"':"")+'>'+inner+"</a>":'<div class="card soon">'+inner+"</div>"}
+function render(){var k=q.trim().toLowerCase(),L=D.slice().sort(function(a,b){return (a.e&&dd(a.e)<0?1:0)-(b.e&&dd(b.e)<0?1:0)}).filter(function(g){return (!cat||g.c===cat)&&(!k||(g.t+" "+g.u+" "+g.c+" "+g.l).toLowerCase().indexOf(k)>=0)});
+  grid.innerHTML=L.slice(0,shown).map(function(g,n){return card(g,n)}).join("");
+  var left=L.length-Math.min(shown,L.length);more.hidden=left<=0;more.textContent="더 보기 ("+left+")";empty.hidden=L.length>0}
+document.querySelectorAll(".tile").forEach(function(c){c.addEventListener("click",function(){cat=c.getAttribute("data-cat");shown=PAGE;document.querySelectorAll(".tile").forEach(function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});render()})});
+document.getElementById("q").addEventListener("input",function(e){q=e.target.value;shown=PAGE;render()});
+more.addEventListener("click",function(){shown+=PAGE;render()});
+render();
+})();
+
+document.querySelectorAll("[data-until]").forEach(function(el){var u=el.getAttribute("data-until"),d=dd(u);el.textContent=d<0?"마감된 혜택이에요":(el.textContent+" · "+(d===0?"D-DAY":"D-"+d));if(d<0)el.classList.add("end")});
+(function(){var M=null;function close(){if(M){M.remove();M=null}}
+function toast(t){var d=document.createElement("div");d.className="mtoast";d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.classList.add("out")},1400);setTimeout(function(){d.remove()},1800)}
+function fb(s){var t=document.createElement("textarea");t.value=s;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();t.setSelectionRange(0,s.length);var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();return ok}
+function copy(s){var done=function(){toast("이메일 주소를 복사했어요")},fail=function(){if(fb(s))done();else window.prompt("이메일 주소",s)};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(s).then(done,fail)}else fail()}
+document.addEventListener("click",function(e){var cp=e.target.closest("[data-copy]");if(cp){copy(cp.getAttribute("data-copy"));return}var a=e.target.closest("[data-mail]");if(M&&!e.target.closest(".mmenu")){var same=a&&a===M._src;close();if(!a||same){if(same)e.preventDefault();return}}if(!a||e.target.closest(".mmenu"))return;e.preventDefault();var mail=a.getAttribute("data-mail");
+M=document.createElement("div");M.className="mmenu";M._src=a;M.innerHTML='<span class="mm-h">'+mail+'</span><button type="button">이메일 복사</button><a href="mailto:'+mail+'">이메일 보내기</a>';document.body.appendChild(M);
+var r=a.getBoundingClientRect(),w=M.offsetWidth;M.style.left=Math.max(10,Math.min(r.left+scrollX,innerWidth-w-10))+"px";M.style.top=(r.bottom+8+scrollY)+"px";
+M.querySelector("button").onclick=function(ev){ev.stopPropagation();copy(mail);close()};M.querySelector("a").onclick=function(ev){ev.stopPropagation();setTimeout(close,0)}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()})})();
+</script></body></html>
