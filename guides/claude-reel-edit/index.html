@@ -130,7 +130,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
 <main id="main"><article class="wrap art">
 <a class="back" href="../../">← 전체 목록</a>
-<p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 05</span><span>13분</span></p>
+<p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 05</span><span>14분</span></p>
 <h1>내 스타일대로 클로드로 릴스 편집: 입문 가이드</h1><p class="lead">따라 하고 싶은 영상을 한 번만 보여주면, Claude가 내 스타일대로 영상을 자르고 자막까지 넣어 줘요. 다음부터는 &quot;편집해줘&quot; 한 줄이면 돼요.</p><p class="tools">사용 툴 · Claude 데스크톱 앱</p>
 <div class="body"><aside class="callout">
 <p><b>세팅하기 → 영상 보여주기 → "편집해줘" → 완성 영상</b></p>
@@ -251,7 +251,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 </tbody>
 </table>
 <p>💡 레퍼런스에는 느낌이 비슷한 영상만 넣어요. 다른 느낌을 섞으면 Claude가 헷갈려요.</p>
-<p>💡 효과음 파일은 이름만 봐도 어떤 소리인지 알게 지어 주세요. 예: <code>띵.mp3</code>, <code>휙.mp3</code>. Claude는 소리를 직접 듣지 못해서 이름을 보고 골라요.</p>
+<p>💡 효과음 파일은 이름만 봐도 어떤 소리인지 알게 지어 주세요. 예: <code>띵.mp3</code>, <code>휙.mp3</code>. Claude는 소리를 직접 듣지 못해서, 효과음 폴더에 효과음목록.txt를 만들어 파일마다 언제 쓰는지 한 줄씩 적어 두면 좋아요. 예: 띵.mp3 = 단계가 바뀔 때, 뽁.mp3 = 카드나 사진이 뜰 때. Claude는 이 목록을 보고 화면에 무언가 나타나는 순간에 맞춰 넣어요.</p>
 <p>💡 설치는 인터넷 속도에 따라 10분 넘게 걸릴 수 있어요. 컴퓨터 빈 공간도 몇 GB 필요해요.</p>
 <figure class="ph"><span>스크린샷 자리</span></figure>
 
@@ -291,8 +291,26 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 
 [저장]
 - 편집규칙.md 파일로 저장하고, CLAUDE.md에는 '편집할 때는 항상 편집규칙.md를 먼저 읽는다'고 적어줘.
-- 내가 한눈에 볼 수 있게 편집규칙.md를 한 장짜리 '편집 디자인 가이드' 이미지(편집디자인가이드.png)로도 만들어줘. 훅, 장면별 화면 배치, 자막 크기·위치·색과 글꼴, 컷과 전환, 소리, 하는 것과 안 하는 것을 실제 크기 예시 화면과 함께 보여줘. 규칙에 없는 내용은 지어내지 말고 '미정'으로 표시해줘.
-- 편집규칙.md가 바뀌면 디자인 가이드도 같이 다시 만든다고 CLAUDE.md에 적어줘.
+- 내가 한눈에 볼 수 있게 편집규칙.md를 그림으로 보는 '편집 디자인 가이드'로도 만들어줘.
+  - 결과: 디자인가이드 폴더에 편집디자인가이드.png(휴대폰으로 보기 편한 세로로 긴 이미지 한 장). HTML로 짜서 내 컴퓨터의 크롬이나 엣지로 캡처하고, 그 HTML도 폰트·사진을 파일 안에 넣어 인터넷 없이 열리게 같이 둬. 새 프로그램은 깔지 마.
+  - 모든 설명은 레퍼런스에서 잘라낸 실제 화면으로 보여줘. 글은 짧게 한 줄에 하나씩.
+  - 맨 위: 만든 날짜, 기준 레퍼런스 이름, '이번에 바뀐 것'.
+  - 섹션(번호 붙여서, 레퍼런스에 없는 건 빼줘):
+    0 한눈에 보기: 핵심 6가지를 카드로
+    1 화면 배치: 실제 화면 위에 피해야 할 곳은 빨강, 글자 위치선과 y값
+    2 훅: 첫 3초에 바뀌는 화면을 시간순 사진으로 + 훅 제목
+    3 장면별 구성: 장면마다 들어가는 요소(번호, 이름, 정보 박스, 자막 등)를 하나씩 따로
+    4 글자 스타일: 실제 폰트 견본(크게), 그림자 있을 때와 없을 때
+    5 강조 자막: 움직임을 4컷으로 + 키프레임 막대
+    6 컷과 리듬: 전체 타임라인, 늘어지는 구간과 고친 구간 비교
+    7 효과음: 소리마다 카드(파일 이름, 쓰는 순간) + 나오는 순서
+    8 색: 색 칩과 코드, 보정 전후 비교
+    9 개인정보: 가리는 예시와 자동으로 놓치기 쉬운 것
+    10 마무리: 마지막 화면과 하지 않는 것 목록
+  - 규칙에 없는 내용은 지어내지 말고 '미정'으로 표시해줘.
+  - 주의: 글자와 견본은 휴대폰에서 읽히게 크게, ① 같은 기호 대신 1, 2를 쓰고, 넣는 사진은 색 프로필을 빼서 원래 색 그대로 보이게 해줘. 다 만들면 PNG를 직접 열어서 잘리거나 깨진 곳이 없는지 확인해줘.
+  - 다시 만들 수 있게 만든 코드를 디자인가이드/그림가이드_만들기.py로 저장해줘.
+- 편집규칙.md가 바뀌면 그림가이드_만들기.py로 디자인 가이드도 다시 만들고, 바뀐 항목에 날짜를 붙인다고 CLAUDE.md에 적어줘.
 
 [확인]
 - 규칙대로 만든 샘플 화면 3장(첫 3초, 중간, 마무리)을 레퍼런스의 같은 장면과 나란히 보여줘.
@@ -315,7 +333,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <p>이제부터는 영상마다 이 두 줄만 보내면 돼요.</p>
 <p>📋 영상마다 보내는 문장</p>
 <div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>촬영본 폴더의 영상을 편집 규칙대로 편집해줘.
-자막 목록을 먼저 보여주고, 내가 좋다고 하면 만들어줘.
+자막 목록과 효과음 자리(몇 초, 어떤 장면, 어떤 효과음)를 표로 먼저 보여주고, 내가 좋다고 하면 만들어줘.
 </code></pre></div>
 <ol>
 <li>자막 목록이 나오면 틀린 글자가 있는지 봐요. 숫자, 영어, 이름이 자주 틀려요.</li>
