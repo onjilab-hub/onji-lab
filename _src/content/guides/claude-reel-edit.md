@@ -13,7 +13,7 @@ tools: Claude 데스크톱 앱
 <div class="vids">
 <figure><video src="@/ex1.mp4" poster="@/ex1.jpg" controls playsinline preload="none"></video><figcaption><b>1. 프롬프트 입력 훅</b><br>화면 녹화 + 결과물 카드</figcaption></figure>
 <figure><video src="@/ex2.mp4" poster="@/ex2.jpg" controls playsinline preload="none"></video><figcaption><b>2. 노트북 작업 훅</b><br>온지 영상 + 화면 녹화 창</figcaption></figure>
-<figure><video src="@/ex3.mp4" poster="@/ex3.jpg" controls playsinline preload="none"></video><figcaption><b>3. 장소 소개</b><br>촬영본 + 장소 라벨</figcaption></figure>
+<figure><video src="@/ex3.mp4" poster="@/ex3.jpg" controls playsinline preload="none"></video><figcaption><b>3. 장소 소개 (테스트본)</b><br>촬영본 + 장소 라벨</figcaption></figure>
 </div>
 
 ## ✅ 시작 전 준비물
