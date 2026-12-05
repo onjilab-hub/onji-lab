@@ -171,8 +171,6 @@ tools: Claude 데스크톱 앱
 
 💡 처음 만든 편집 규칙은 초안이에요. STEP 4에서 고칠 때마다 조금씩 내 스타일에 맞게 채워져요.
 
-<image source="placeholder" />
-
 ## STEP 3. 편집 맡기기
 
 이제부터는 영상마다 이 두 줄만 보내면 돼요.
@@ -190,8 +188,6 @@ tools: Claude 데스크톱 앱
 4. `결과물` 폴더에 생긴 영상을 열어 봐요.
 
 💡 완성 영상은 꼭 소리를 켜고 끝까지 봐요. Claude는 소리를 직접 듣지 못해요.
-
-<image source="placeholder" />
 
 ## STEP 4. 말로 고치기
 
