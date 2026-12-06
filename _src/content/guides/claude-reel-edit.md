@@ -44,7 +44,7 @@ tools: Claude 데스크톱 앱
 4. 실행 위치가 <b>이 컴퓨터</b>인지 확인해요.
 5. 아래 문장을 통째로 복사해서 보내요.
 
-💡 Windows라면 Git이라는 프로그램이 먼저 있어야 해요. Code 탭에 들어갔는데, 아예 들어가지지 않고 Git이 필요하다는 안내가 뜨면 [git-scm.com/downloads/win](https://git-scm.com/downloads/win)에서 받아 설치하고(계속 <b>Next</b>만 눌러도 돼요), Claude 앱을 껐다 켜요.
+💡 Windows에서 Code 탭에 "Git이 필요하다"는 안내가 뜨면, 먼저 Claude 앱을 최신 버전으로 업데이트해 보세요. 그래도 뜨면 [git-scm.com/downloads/win](https://git-scm.com/downloads/win)에서 Git을 받아 설치하고(계속 <b>Next</b>만 눌러도 돼요), Claude 앱을 껐다 켜요.
 
 📋 세팅할 때 보내는 프롬프트
 
