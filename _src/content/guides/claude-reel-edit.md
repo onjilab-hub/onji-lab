@@ -40,6 +40,7 @@ tools: Claude 데스크톱 앱
 1. [claude.com/download](https://claude.com/download)에서 Claude 앱을 받아 설치하고 로그인해요. 유료 플랜이어야 해요.
 2. 바탕화면에 새 폴더를 하나 만들어요. 이름은 자유예요. 예: `클로드편집`
 3. Claude 앱 위쪽의 <b>Code</b> 탭을 누르고, 폴더 선택에서 방금 만든 폴더를 골라요.
+    <span class="shots"><img src="@/step1-code-tab.png" alt="Claude 앱 왼쪽 위의 Code 탭 버튼" loading="lazy"><img src="@/step1-folder.png" alt="입력창 아래의 폴더 선택 버튼" loading="lazy"></span>
 4. 실행 위치가 <b>이 컴퓨터</b>인지 확인해요.
 5. 아래 문장을 통째로 복사해서 보내요.
 
