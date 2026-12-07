@@ -52,6 +52,7 @@ def notion_to_md(body, base=""):
     body = re.sub(r'<image source="([^"]*)"\s*>(.*?)</image>', imgcap, body, flags=re.S)
     body = body.replace('src="@/', 'src="' + base)
     body = body.replace('poster="@/', 'poster="' + base)
+    body = body.replace('href="@/', 'href="' + base)
     body = re.sub(r'<image source="([^"]*)"\s*/>', img, body)
     body = re.sub(r"<callout[^>]*>\n?(.*?)\n?</callout>",
                   lambda m: '\n<aside class="callout" markdown="1">\n%s\n</aside>\n' % m.group(1).strip(), body, flags=re.S)
