@@ -63,6 +63,8 @@ tools: Claude, Higgsfield (Happy Wan, Seedance 2.5)
 
 → "그냥 스포츠웨어"로 팔면 나이키와 같은 기준으로 비교당하니, '발볼 넓은 한국인 발 전용 러닝화'처럼 비교 기준 자체를 바꾸라는 답을 받았어요.
 
+<figure class="ans"><img src="@/answer1.webp" alt="왜 안 팔리는지 물었을 때 Claude의 답" loading="lazy"><figcaption>Claude가 실제로 준 답이에요 (화면 녹화)</figcaption></figure>
+
 <b>📋 비싸다는 말을 들을 때</b>
 
 ```txt
@@ -71,6 +73,8 @@ tools: Claude, Higgsfield (Happy Wan, Seedance 2.5)
 
 → 신발 말고 '첫 10K 완주'를 팔고, 8주 러닝 플랜과 30일 실착 보증을 얹으라는 답을 받았어요.
 
+<figure class="ans"><img src="@/answer2.webp" alt="비싸다는 말을 들을 때 Claude의 답" loading="lazy"><figcaption>Claude가 실제로 준 답이에요 (화면 녹화)</figcaption></figure>
+
 <b>📋 콘텐츠 효율을 높이고 싶을 때</b>
 
 ```txt
@@ -78,6 +82,8 @@ tools: Claude, Higgsfield (Happy Wan, Seedance 2.5)
 ```
 
 → 사람들이 공유하는 이유 6가지에 맞춰, 느낌이 다 다른 훅 5개와 테스트 방법을 받았어요.
+
+<figure class="ans"><img src="@/answer3.webp" alt="콘텐츠 효율을 물었을 때 Claude의 답" loading="lazy"><figcaption>Claude가 실제로 준 답이에요 (화면 녹화)</figcaption></figure>
 
 ## STEP 3. 클로드에 힉스필드 연결하기
 
