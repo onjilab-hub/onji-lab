@@ -37,7 +37,7 @@ tools: Claude, Higgsfield (Happy Wan, Seedance 2.5)
 
 ## STEP 1. 스킬 파일을 Claude에 올리기
 
-처음 한 번만 해요. Claude 유료 구독이 필요해요.
+처음 한 번만 해요. 스킬은 Claude 무료 플랜에서도 쓸 수 있어요. <b>설정 → 기능</b>에서 <b>코드 실행</b>이 켜져 있어야 해요.
 
 1. 위의 <b>마케팅 책 7권 스킬 한 번에 받기</b>를 눌러 zip 파일을 받아요.
 2. Claude 앱에서 <b>설정 → 플러그인</b>으로 들어가요.
