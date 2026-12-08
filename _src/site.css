@@ -122,3 +122,5 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 .sfx{display:grid;gap:10px;margin:12px 0 14px}.sfx>div{border:1px solid var(--hair);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.55}.sfx audio{display:block;width:100%;max-width:360px;height:36px;margin-top:8px}
 .sfxdl{display:inline-block;margin:2px 0 12px;padding:10px 16px;border-radius:999px;background:#111;color:#fff !important;font-weight:700;font-size:15px;text-decoration:none}
 .gvid{margin:14px 0 22px;max-width:420px}.gvid img{width:100%;border-radius:12px;display:block;background:#000}.gvid figcaption{font-size:13px;margin-top:6px;color:#555}
+
+.ans{margin:12px 0 26px}.ans img{width:100%;max-width:632px;border-radius:12px;display:block;border:1px solid #e5e5e5;background:#fff}.ans figcaption{font-size:13px;margin-top:6px;color:#555}
