@@ -124,7 +124,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 .pl button{appearance:none;border:0;background:none;padding:0;font:inherit;font-weight:700;cursor:pointer;color:#1D6CE0;text-decoration:underline;text-underline-offset:3px;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 @media(min-width:700px){.hero .lead2{font-size:17px;margin-top:10px}}
 .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 22px}.vids figure{margin:0}.vids img{width:100%;aspect-ratio:9/16;border-radius:12px;display:block;background:#000;object-fit:cover}.vids figcaption{font-size:13px;line-height:1.45;margin-top:6px;color:#555}
-.shots{display:block;margin:10px 0 8px}.shots img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:10px;border:1px solid var(--hair)}
+.shotnote{display:block;font-size:14px;line-height:1.6;color:var(--mute);margin:-2px 0 6px}.shots{display:block;margin:10px 0 8px}.shots img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:10px;border:1px solid var(--hair)}
 .sfx{display:grid;gap:10px;margin:12px 0 14px}.sfx>div{border:1px solid var(--hair);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.55}.sfx audio{display:block;width:100%;max-width:360px;height:36px;margin-top:8px}
 .sfxdl{display:inline-block;margin:2px 0 12px;padding:10px 16px;border-radius:999px;background:#111;color:#fff !important;font-weight:700;font-size:15px;text-decoration:none}
 .gvid{margin:14px 0 22px;max-width:420px}.gvid img{width:100%;border-radius:12px;display:block;background:#000}.gvid figcaption{font-size:13px;margin-top:6px;color:#555}
@@ -136,7 +136,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
 <main id="main"><article class="wrap art">
 <a class="back" href="../../">← 전체 목록</a>
-<p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 07</span><span>16분</span></p>
+<p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 07</span><span>17분</span></p>
 <h1>내 스타일대로 클로드로 릴스 편집: 입문 가이드</h1><p class="lead">따라 하고 싶은 영상을 한 번만 보여주면, Claude가 내 스타일대로 영상을 자르고 자막까지 넣어 줘요. 다음부터는 &quot;편집해줘&quot; 한 줄이면 돼요.</p><p class="tools">사용 툴 · Claude 데스크톱 앱</p>
 <div class="body"><aside class="callout">
 <p><b>세팅하기 → 영상 보여주기 → "편집해줘" → 완성 영상</b></p>
@@ -365,17 +365,24 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <p>💡 샘플이 다르게 생겼으면 보이는 대로 말해요. 예: <code>자막이 더 굵고 커야 해. 고쳐서 다시 보여줘.</code></p>
 <p>💡 처음 만든 편집 규칙은 초안이에요. STEP 4에서 고칠 때마다 조금씩 내 스타일에 맞게 채워져요.</p>
 <h2>STEP 3. 편집 맡기기</h2>
-<p>이제부터는 영상마다 이 한 줄만 보내면 돼요.</p>
-<p>📋 영상마다 보내는 문장</p>
-<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>촬영본 폴더의 영상을 편집 규칙대로 편집해줘.
-</code></pre></div>
+<p>영상마다 이렇게 해요.</p>
 <ol>
-<li>편집 계획 표가 먼저 나와요. 자막에 틀린 글자가 있는지 봐요. 숫자, 영어, 이름이 자주 틀려요.</li>
-<li>틀린 곳은 <code>3번 '클러드'를 '클로드'로 고쳐줘</code>처럼 말해요.</li>
-<li>다 맞으면 <code>좋아, 만들어줘</code>라고 보내요.</li>
-<li><code>결과물</code> 폴더에 생긴 영상을 열어 봐요.</li>
+<li><code>촬영본</code> 폴더 안에 이번 영상용 폴더를 만들고, 쓸 파일을 모두 넣어요(촬영 영상 여러 개, 나레이션 녹음, 자료화면 등). 예: <code>261209_용산카페추천</code>
+    <span class="shots"><img src="../../assets/g/claude-reel-edit/step3-folder.png" alt="촬영본 안의 영상용 폴더 예시: 사진, 영상, 대본 파일이 함께 들어 있음" loading="lazy"></span>
+    <span class="shotnote">💬 저는 테스트라 막 넣었는데, 파일명을 Claude가 이해할 수 있게 바꿔 주는 게 더 좋아요.</span></li>
+<li>Claude 앱 <b>Code</b> 탭에서 <code>클로드편집</code> 폴더를 골라 새 대화를 열어요.</li>
+<li>아래 문장을 복사해서 폴더 이름만 내 것으로 바꿔 보내요. 대본이 있으면 <code>[대본]</code> 아래에 붙여 넣고, 없으면 그 줄은 지워요.</li>
 </ol>
-<p>💡 완성 영상은 꼭 소리를 켜고 끝까지 봐요. Claude는 소리를 직접 듣지 못해요.</p>
+<p>📋 영상마다 보내는 문장</p>
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>촬영본/261209_용산카페추천 폴더의 영상을 편집 규칙대로 편집해줘.
+
+[대본]
+여기에 대본 붙여 넣기
+</code></pre></div>
+<ol start="4">
+<li>편집 계획 표가 나오면 자막 글자(특히 숫자, 영어, 이름)를 확인하고, 괜찮으면 <code>좋아, 만들어줘</code>라고 보내요.</li>
+</ol>
+<p>💡 완성 영상은 <code>결과물</code> 폴더에 생겨요. 꼭 소리를 켜고 끝까지 봐요. Claude는 소리를 직접 듣지 못해요.</p>
 <h2>STEP 4. 말로 고치기</h2>
 <p>마음에 안 드는 곳은 본 대로 말하면 돼요. 그 장면을 캡처해서 같이 보내면 더 정확해요.</p>
 <table>
