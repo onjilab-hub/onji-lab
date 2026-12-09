@@ -1,5 +1,14 @@
 [
  {
+  "slug": "infinite-zoom",
+  "title": "사진만 넣으면 클로드가 한번에 만드는 인피니트 줌 영상",
+  "date": "2026-12-09",
+  "category": "AI 영상",
+  "summary": "",
+  "ready": false,
+  "label": "인피니트 줌"
+ },
+ {
   "slug": "marketing-books-skill",
   "title": "마케터 필독서 7권이 담긴 클로드 스킬 쓰는 법 + 힉스필드 연결",
   "date": "2026-12-08",
