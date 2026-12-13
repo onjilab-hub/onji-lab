@@ -1,9 +1,9 @@
 ---
-summary: 호텔 객실 사진 몇 장을 GPT-6.3 Astra에 주면 평면도·3D 모형·카메라 동선까지 만들고, 힉스필드 Happy Wan이 실사 룸투어 영상으로 바꿔 줘요. 채팅 하나에서 복사용 요청 문장 5개로 끝나요.
+summary: 원하는 공간의 사진 몇 장을 GPT-6.3 Astra에 주면 평면도·3D 모형·카메라 동선까지 만들고, 힉스필드 Happy Wan이 실사 룸투어 영상으로 바꿔 줘요. 채팅 하나에서 복사용 요청 문장 5개로 끝나요.
 tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 ---
 <callout>
-<b>힉스필드 연결 → 객실 사진 넣고 평면도 → Blender 3D 모형 → 빨간 선 동선 + 카메라 영상 → 구역별 실사 이미지 → Happy Wan으로 룸투어</b><br>
+<b>힉스필드 연결 → 공간 사진 넣고 평면도 → Blender 3D 모형 → 빨간 선 동선 + 카메라 영상 → 구역별 실사 이미지 → Happy Wan으로 룸투어</b><br>
 처음부터 끝까지 <b>ChatGPT 채팅 하나</b>에서 아래 문장을 차례로 복사해 보내면 돼요.
 </callout>
 
@@ -12,7 +12,7 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 | STEP | 할 일 | 누가 |
 | --- | --- | --- |
 | 0 | ChatGPT에 힉스필드 연결 | 처음 한 번 |
-| 1 | 객실 사진으로 2D 평면도 | GPT |
+| 1 | 공간 사진으로 2D 평면도 | GPT |
 | 2 | 평면도로 Blender 3D 모형 | GPT |
 | 3 | 빨간 선 동선 + 카메라 영상 | GPT |
 | 4 | 구역별 실사 이미지 | 힉스필드 |
@@ -20,17 +20,17 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 ## 🧳 준비물은 딱 3가지
 
-1. <b>객실 사진 6~10장</b> (예약 사이트·호텔 홈페이지 사진이면 충분해요)
-2. <b>객실 면적(㎡)</b> (예약 사이트 객실 정보에 있어요)
-3. <b>호텔 객실 상세 페이지 링크</b> (정확한 객실 타입이 나오는 페이지)
+1. <b>공간 사진 6~10장</b> (집, 호텔, 카페, 매장 등 원하는 공간이면 돼요. 직접 찍은 사진이나 홈페이지 사진 모두 좋아요)
+2. <b>공간 면적(㎡)</b> (대략적인 값이어도 괜찮아요)
+3. <b>공간 소개 페이지 링크</b> (있으면. 숙소·매장 상세 페이지, 부동산 매물 페이지 등)
 
-💡 호텔 홈페이지에 <b>객실 평면도</b>가 있으면 같이 넣어 주세요. 정확도가 확 올라가요. 투숙객 후기 사진(구글맵·블로그)도 있으면 좋아요.
+💡 <b>평면도나 실측 치수</b>가 있으면 같이 넣어 주세요. 정확도가 확 올라가요. 후기 사진(구글맵·블로그)도 있으면 좋아요.
 
 <b>이런 사진이 특히 중요해요</b>
 
-- 현관에서 객실 전체를 바라본 사진
-- 침대에서 창가를 바라본 사진, 창가에서 객실 안쪽을 바라본 사진
-- 침실과 욕실이 한 화면에 나오는 사진
+- 입구에서 공간 전체를 바라본 사진
+- 안쪽에서 창가를 바라본 사진, 창가에서 안쪽을 바라본 사진
+- 방과 방(예: 침실과 욕실)이 한 화면에 나오는 사진
 - 문·복도처럼 공간이 이어지는 부분이 보이는 사진
 
 인테리어 디테일 사진보다 <b>두 공간이 한 화면에 같이 보이는 사진</b>이 구조를 파악하는 데 훨씬 도움이 돼요.
@@ -50,22 +50,22 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 💡 여기서부터 마지막 영상까지 <b>같은 채팅</b>에서 이어서 보내요. 그래야 GPT가 앞에서 만든 평면도·모형·영상을 기억하고 그대로 써요.
 
-## STEP 1. 객실 사진으로 2D 평면도 그리기
+## STEP 1. 공간 사진으로 2D 평면도 그리기
 
-사진(+ 있으면 호텔 평면도)을 첨부하고, <b>[대괄호]만 바꿔서</b> 보내요.
+사진(+ 있으면 평면도)을 첨부하고, <b>[대괄호]만 바꿔서</b> 보내요.
 
-<image source="@/01.jpg">GPT가 그린 2D 평면도. 구역 이름과 치수(m)가 들어가요</image>
+<image source="@/01.jpg">GPT가 그린 2D 평면도 (예시). 구역 이름과 치수(m)가 들어가요</image>
 
 ```txt
-예약하려는 호텔의 객실 사진이야.
+룸투어 영상으로 만들고 싶은 [공간 종류: 예) 호텔 객실, 우리 집, 카페] 사진이야.
 
-객실 면적은 [00]㎡이고, 객실 종류와 구조는
-첨부한 사진과 아래 호텔 공식 홈페이지를 참고해줘.
+면적은 [00]㎡이고, 공간의 종류와 구조는
+첨부한 사진과 아래 링크를 참고해줘.
 
-[호텔 객실 상세 페이지 링크]
+[공간 소개 페이지 링크 (없으면 이 줄은 지우기)]
 
 사진마다 촬영된 위치와 방향을 분석해서
-객실의 전체 구조와 공간별 연결 관계를 파악해줘.
+공간의 전체 구조와 공간별 연결 관계를 파악해줘.
 
 문, 창문, 침대 등 가구의 크기와 비율을 기준으로
 공간별 가로·세로 길이와 천장 높이를 추정해줘.
@@ -84,10 +84,10 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 ## STEP 2. 평면도로 Blender 3D 모형 만들기
 
-<image source="@/02.jpg">평면도를 그대로 세운 Blender 객실 모형</image>
+<image source="@/02.jpg">평면도를 그대로 세운 Blender 3D 모형 (예시)</image>
 
 ```txt
-방금 만든 평면도 그대로 Blender로 객실 3D 모형을 만들어줘.
+방금 만든 평면도 그대로 Blender로 공간 3D 모형을 만들어줘.
 
 - 벽, 문, 창문 위치와 크기는 평면도와 똑같이
 - 천장 높이는 앞에서 추정한 값으로
@@ -103,7 +103,7 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 <image source="@/03.jpg">평면도 위 빨간 선 동선 (① 현관 → ② 욕실 앞 → ③ 침대 앞 → ④ 창가)</image>
 
-순서는 <b>[대괄호]</b>를 내 객실에 맞게 바꿔요.
+순서는 <b>[대괄호]</b>를 내 공간에 맞게 바꿔요.
 
 ```txt
 평면도 위에 룸투어 동선을 빨간 선으로 그려줘.
@@ -121,7 +121,7 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 ## STEP 4. 구역마다 실사 이미지 한 장씩 만들기
 
-회색 모형에 <b>진짜 호텔 같은 재질과 빛</b>을 입혀 줄 기준 사진이에요. 구역마다 한 장씩 만들어요.
+회색 모형에 <b>실제 공간 같은 재질과 빛</b>을 입혀 줄 기준 사진이에요. 구역마다 한 장씩 만들어요.
 
 <image source="@/04.jpg">구역별 실사 이미지 4장 (거실, 욕실, 침실, 테라스)</image>
 
@@ -130,12 +130,12 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 - 세로 9:16
 - 구도는 Blender 카메라 영상에서 그 구역을 지나갈 때의 화면과 맞추기
-- 재질, 색, 조명은 처음에 첨부한 호텔 사진을 그대로 따라가기
+- 재질, 색, 조명은 처음에 첨부한 사진을 그대로 따라가기
 - 네 장 모두 같은 재질과 조명으로 통일: [예: 크림색 대리석 바닥, 원목 가구, 흰 리넨, 높은 라탄 천장, 통창 밖 바다]
 - 사람, 글자, 로고는 넣지 않기
 ```
 
-💡 재질 단어는 내 호텔 사진에 맞게 바꿔요. 네 장이 같은 단어를 쓰면 영상에서 방이 바뀌어도 한 객실처럼 보여요.
+💡 재질 단어는 내 공간 사진에 맞게 바꿔요. 네 장이 같은 단어를 쓰면 영상에서 방이 바뀌어도 한 공간처럼 보여요.
 
 ## STEP 5. Happy Wan으로 룸투어 영상 완성하기
 
@@ -151,7 +151,7 @@ STEP 3의 카메라 영상(움직임)과 STEP 4의 실사 이미지(겉모습)�
 - 세로 9:16, 30초, 720p
 
 영상 프롬프트는 아래 영어 문장을 그대로 써줘.
-A smooth first-person walkthrough of a luxury hotel room. Follow the camera path of the reference video exactly, at eye level, with no shake. Each area must match its reference image: same layout, materials, colors and lighting. Photorealistic, natural daylight, no people, no text.
+A smooth first-person walkthrough of the space. Follow the camera path of the reference video exactly, at eye level, with no shake. Each area must match its reference image: same layout, materials, colors and lighting. Photorealistic, natural daylight, no people, no text.
 
 만들기 전에 예상 크레딧을 먼저 알려주고, 내가 확인하면 시작해줘.
 ```
@@ -160,7 +160,7 @@ A smooth first-person walkthrough of a luxury hotel room. Follow the camera path
 
 ## ❓ 자주 묻는 질문
 
-<b>Q. 실제 호텔방과 똑같이 나오나요?</b><br>
+<b>Q. 실제 공간과 똑같이 나오나요?</b><br>
 사진으로 추정해서 만드는 거라 세부는 다를 수 있어요. 공간이 어떻게 이어지는지 보이는 사진과 평면도를 많이 줄수록 실제와 비슷해져요.
 
 <b>Q. 평면도가 이상하게 나와요.</b><br>

@@ -1,12 +1,12 @@
 [
  {
   "slug": "room-tour",
-  "title": "사진 몇 장으로 호텔 룸투어 영상 만들기 (GPT-6.3 Astra × 힉스필드)",
+  "title": "사진 몇 장으로 원하는 공간 룸투어 영상 만들기 (GPT-6.3 Astra × 힉스필드)",
   "date": "2026-12-13",
   "category": "AI 영상",
   "summary": "",
   "ready": false,
-  "label": "호텔 룸투어"
+  "label": "룸투어 영상"
  },
  {
   "slug": "infinite-zoom",
