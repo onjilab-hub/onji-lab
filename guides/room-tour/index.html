@@ -138,7 +138,9 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <a class="back" href="../../">← 전체 목록</a>
 <p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 13</span><span>8분</span></p>
 <h1>사진 몇 장으로 원하는 공간 룸투어 영상 만들기 (GPT-6.3 Astra × 힉스필드)</h1><p class="lead">원하는 공간의 사진 몇 장을 GPT-6.3 Astra에 주면 평면도·3D 모형·카메라 동선까지 만들고, 힉스필드 Happy Wan이 실사 룸투어 영상으로 바꿔 줘요. 채팅 하나에서 복사용 요청 문장 5개로 끝나요.</p><p class="tools">사용 툴 · ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)</p>
-<div class="body"><aside class="callout">
+<div class="body"><figure class="gvid"><img src="../../assets/g/room-tour/compare.webp" alt="왼쪽 Blender 카메라 영상, 오른쪽 Happy Wan 완성 영상" loading="lazy"><figcaption>완성본이에요. 왼쪽이 GPT가 만든 카메라 영상, 오른쪽이 힉스필드 Happy Wan 결과예요</figcaption></figure>
+
+<aside class="callout">
 <p><b>힉스필드 연결 → 공간 사진 넣고 평면도 → Blender 3D 모형 → 빨간 선 동선 + 카메라 영상 → 구역별 실사 이미지 → Happy Wan으로 룸투어</b><br>
 처음부터 끝까지 <b>ChatGPT 채팅 하나</b>에서 아래 문장을 차례로 복사해 보내면 돼요.</p>
 </aside>
@@ -202,7 +204,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 <h2>STEP 0. ChatGPT에 힉스필드 연결하기</h2>
 <p>처음 한 번만 해요.</p>
 <ol>
-<li>👉 <a href="https://higgsfield.ai/ko/mcp" target="_blank" rel="noopener">Higgsfield 연결 페이지 바로가기</a> 에서 <b>ChatGPT</b> 탭을 고르고 <b>ChatGPT에 Higgsfield 추가하기</b>를 눌러요.</li>
+<li>👉 <a href="https://higgsfield.ai/ab/jlmmpc" target="_blank" rel="noopener">힉스필드 바로가기</a> 로 들어가 가입·로그인한 뒤, ChatGPT 연결 메뉴에서 <b>ChatGPT에 Higgsfield 추가하기</b>를 눌러요.</li>
 <li>ChatGPT로 넘어가면 연결을 허용하고 힉스필드 계정으로 로그인해요.</li>
 <li>ChatGPT에서 <b>새 채팅</b>을 열고, 모델을 <b>GPT-6.3 Astra</b>로 골라요.</li>
 <li>첫 메시지로 연결부터 확인해요.</li>
@@ -280,9 +282,7 @@ button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-h
 </code></pre></div>
 <p>💡 재질 단어는 내 공간 사진에 맞게 바꿔요. 네 장이 같은 단어를 쓰면 영상에서 방이 바뀌어도 한 공간처럼 보여요.</p>
 <h2>STEP 5. Happy Wan으로 룸투어 영상 완성하기</h2>
-<p>STEP 3의 카메라 영상(움직임)과 STEP 4의 실사 이미지(겉모습)를 같이 넘기면, Happy Wan이 동선을 따라가는 실사 룸투어를 만들어 줘요.</p>
-<figure class="gvid"><img src="../../assets/g/room-tour/compare.webp" alt="왼쪽 Blender 카메라 영상, 오른쪽 Happy Wan 완성 영상" loading="lazy"><figcaption>왼쪽이 GPT가 만든 카메라 영상, 오른쪽이 Happy Wan 완성본이에요. 동선을 그대로 따라가요</figcaption></figure>
-
+<p>STEP 3의 카메라 영상(움직임)과 STEP 4의 실사 이미지(겉모습)를 같이 넘기면, Happy Wan이 동선을 따라가는 실사 룸투어를 만들어 줘요. (맨 위 완성본처럼요)</p>
 <div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code class="language-txt">힉스필드 Happy Wan으로 완성 룸투어 영상을 만들어줘.
 
 - 참조 영상: STEP 3에서 만든 Blender 카메라 영상 (카메라 움직임을 그대로 따라가기)

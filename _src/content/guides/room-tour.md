@@ -2,6 +2,8 @@
 summary: 원하는 공간의 사진 몇 장을 GPT-6.3 Astra에 주면 평면도·3D 모형·카메라 동선까지 만들고, 힉스필드 Happy Wan이 실사 룸투어 영상으로 바꿔 줘요. 채팅 하나에서 복사용 요청 문장 5개로 끝나요.
 tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 ---
+<figure class="gvid"><img src="@/compare.webp" alt="왼쪽 Blender 카메라 영상, 오른쪽 Happy Wan 완성 영상" loading="lazy"><figcaption>완성본이에요. 왼쪽이 GPT가 만든 카메라 영상, 오른쪽이 힉스필드 Happy Wan 결과예요</figcaption></figure>
+
 <callout>
 <b>힉스필드 연결 → 공간 사진 넣고 평면도 → Blender 3D 모형 → 빨간 선 동선 + 카메라 영상 → 구역별 실사 이미지 → Happy Wan으로 룸투어</b><br>
 처음부터 끝까지 <b>ChatGPT 채팅 하나</b>에서 아래 문장을 차례로 복사해 보내면 돼요.
@@ -39,7 +41,7 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 처음 한 번만 해요.
 
-1. 👉 [Higgsfield 연결 페이지 바로가기](https://higgsfield.ai/ko/mcp) 에서 <b>ChatGPT</b> 탭을 고르고 <b>ChatGPT에 Higgsfield 추가하기</b>를 눌러요.
+1. 👉 [힉스필드 바로가기](https://higgsfield.ai/ab/jlmmpc) 로 들어가 가입·로그인한 뒤, ChatGPT 연결 메뉴에서 <b>ChatGPT에 Higgsfield 추가하기</b>를 눌러요.
 2. ChatGPT로 넘어가면 연결을 허용하고 힉스필드 계정으로 로그인해요.
 3. ChatGPT에서 <b>새 채팅</b>을 열고, 모델을 <b>GPT-6.3 Astra</b>로 골라요.
 4. 첫 메시지로 연결부터 확인해요.
@@ -139,9 +141,7 @@ tools: ChatGPT (GPT-6.3 Astra), Higgsfield (Happy Wan)
 
 ## STEP 5. Happy Wan으로 룸투어 영상 완성하기
 
-STEP 3의 카메라 영상(움직임)과 STEP 4의 실사 이미지(겉모습)를 같이 넘기면, Happy Wan이 동선을 따라가는 실사 룸투어를 만들어 줘요.
-
-<figure class="gvid"><img src="@/compare.webp" alt="왼쪽 Blender 카메라 영상, 오른쪽 Happy Wan 완성 영상" loading="lazy"><figcaption>왼쪽이 GPT가 만든 카메라 영상, 오른쪽이 Happy Wan 완성본이에요. 동선을 그대로 따라가요</figcaption></figure>
+STEP 3의 카메라 영상(움직임)과 STEP 4의 실사 이미지(겉모습)를 같이 넘기면, Happy Wan이 동선을 따라가는 실사 룸투어를 만들어 줘요. (맨 위 완성본처럼요)
 
 ```txt
 힉스필드 Happy Wan으로 완성 룸투어 영상을 만들어줘.
