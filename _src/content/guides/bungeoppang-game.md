@@ -2,12 +2,12 @@
 summary: 내 사진 한 장으로 주인공과 배경 그림을 힉스필드로 만들고, GPT-6.3 Astra가 그 그림으로 바로 플레이할 수 있는 붕어빵 장사 게임을 만들어 줘요. 복사용 프롬프트 2개면 끝나요.
 tools: ChatGPT (GPT-6.3 Astra), Higgsfield
 ---
-<figure class="gvid wide"><video src="@/opening.mp4" poster="@/poster.jpg" autoplay muted loop playsinline controls></video><figcaption>완성본이에요. 프롬프트 2개로 만든 '온지의 붕어빵가게' 오프닝 화면</figcaption></figure>
-
 <callout>
 <b>힉스필드 연결 → ① 힉스필드로 주인공·배경 그림 → ② 아스트라로 게임 만들기</b><br>
 <b>ChatGPT 채팅 하나</b>에서 아래 프롬프트 2개를 차례로 보내면 돼요.
 </callout>
+
+<figure class="gvid wide"><img src="@/opening.webp" alt="온지의 붕어빵가게 게임 오프닝 화면" loading="lazy"><figcaption>완성본이에요. 프롬프트 2개로 만든 '온지의 붕어빵가게' 오프닝 화면</figcaption></figure>
 
 ## STEP 0. ChatGPT에 힉스필드 연결하기
 
