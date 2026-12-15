@@ -1,5 +1,14 @@
 [
  {
+  "slug": "bungeoppang-game",
+  "title": "프롬프트 2개로 내 붕어빵 장사 게임 만들기 (GPT-6.3 Astra × 힉스필드)",
+  "date": "2026-12-15",
+  "category": "생산성",
+  "summary": "",
+  "ready": false,
+  "label": "붕어빵 게임"
+ },
+ {
   "slug": "room-tour",
   "title": "사진 몇 장으로 원하는 공간 룸투어 영상 만들기 (GPT-6.3 Astra × 힉스필드)",
   "date": "2026-12-13",
