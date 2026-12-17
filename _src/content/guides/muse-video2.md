@@ -3,24 +3,18 @@ summary: 메타의 영상 모델 Muse Video 2를 힉스필드에서 써 본 활�
 tools: Higgsfield (Muse Video 2)
 ---
 <callout>
-<b>Muse Video 2 on Higgsfield</b> 👉 [힉스필드 바로가기](https://higgsfield.ai/) <b>신규 가입은 7일 무료</b>로 써 볼 수 있어요.<br>
+<b>Muse Video 2 on Higgsfield</b> 👉 [힉스필드 바로가기](https://higgsfield.ai/)<br>
 아래는 릴스 속 영상을 만들 때 쓴 프롬프트예요. <b>[대괄호] 안만 내 걸로 바꿔서</b> 붙여 넣으면 돼요. (대괄호는 지워요)
 </callout>
 
-<figure class="gvid"><img src="@/top.webp" alt="Muse Video 2로 만든 결과 네 가지" loading="lazy"><figcaption>전부 Muse Video 2로 만든 결과예요</figcaption></figure>
-
-## ✅ 한눈에 보기
-
-| 활용 | 넣는 것 | 결과 |
-| --- | --- | --- |
-| 1. AI 영상과 자막, 화면 요소를 한 번에 | 내 사진 + 프롬프트 | 90년대 길거리 인터뷰, 미국 토크쇼 |
-| 2. 시네마틱 영상 | 내 사진 + 프롬프트 | 우는 연기, 큰 새를 타고 출근 |
-| 3. 찍어 둔 영상 보정하기 | 내 영상 1개 + 한 줄 | 하늘 바꾸기, 필름 색감 |
-| 4. 릴스 스타일 따라 하기 | 따라 할 릴스 + 내 원본 영상 | 같은 편집 스타일의 새 릴스 |
+<figure class="gvid wide"><img src="@/top.webp" alt="Muse Video 2로 만든 결과 네 가지" loading="lazy" style="border-radius:0;background:none"><figcaption>전부 Muse Video 2로 만든 결과예요</figcaption></figure>
 
 ## 시작하기 전에
 
 1. 👉 [힉스필드 바로가기](https://higgsfield.ai/) 로 들어가 가입·로그인해요.
+
+    🎁 <b>이벤트</b> 힉스필드 신규 가입자는 <b>Muse Video 2를 7일 동안 무료</b>로 쓸 수 있어요.
+
 2. 영상 만들기에서 모델을 <b>Muse Video 2</b>로 골라요.
 3. 사진이나 영상을 첨부하고, 프롬프트를 붙여 넣은 뒤 비율과 길이를 골라요.
 
@@ -54,8 +48,6 @@ Korean TV street interview in Apgujeong, Seoul, summer 1998. The picture looks l
 Shot on a late-night American TV talk show called "[NIGHT OWL LIVE]", the show name shown on the backdrop and in a corner graphic. A host's desk, a city skyline backdrop, a studio audience. The host is a fictional man in his 40s with short curly hair, wearing a plain grey t-shirt, a tech CEO vibe; he does not resemble any real person. The young woman from the reference images (take only her face and [short black bob], not her clothes) sits on the guest couch in [a black blazer]. Host, in English: "[Meta's Muse Video 2. Honest review?]" She answers only in Korean: "[진짜 좋아요. 이런 자막이나 화면 요소도 만들더라고요.]" While she speaks, TV-style English subtitles appear at the bottom: "[It's really good. It even makes subtitles and on-screen graphics like these.]" The audience laughs.
 ```
 
-💡 진행자는 실제 인물 말고 <b>가상의 인물</b>로 적어 주세요. 프로그램 이름도 지어낸 이름이에요.
-
 ## 2. 시네마틱 영상
 
 ### 비 오는 버스 정류장, 우는 연기
@@ -77,8 +69,6 @@ Night, heavy rain, a bus stop in Seoul. The woman from the reference photos is o
 ```txt
 iPhone vlog footage, handheld, natural morning light, realistic phone camera look. Shot 1: on a quiet Seoul street in the morning, the young woman from the reference images (take only her face and [short black bob], not her clothes) climbs onto the back of a giant white bird that crouches on the sidewalk. She wears [a beige trench coat]. Shot 2: her POV from the bird's back, holding the phone, the bird takes off and glides low over the city during the morning commute, white feathers and wind in frame. No logos, no text on screen.
 ```
-
-💡 릴스에 쓴 프롬프트에는 셋째 컷(지하철 승객이 찍은 장면)이 더 있었는데 어색하게 나와서 여기서는 뺐어요. 컷은 두 개쯤이 좋았어요.
 
 ## 3. 찍어 둔 영상 보정하기
 
@@ -113,6 +103,8 @@ Make a 20-second Instagram Reel in the same editing style as the first video (ti
 ```
 
 💡 괄호 안에 <b>따라 할 요소</b>(제목, 번호 라벨, 자막, 빠른 컷)를 적어 주면 제목과 자막 배치까지 따라 해요.
+
+보여 드린 결과는 한 번의 시도로 뽑힌 결과물인데 솔직히 완벽하진 않았어요. 마음에 들 때까지 자막, 효과음 등을 몇 번 더 수정하셔야 해요. 그래도 한 번에 이 정도로 스타일을 복제하는 걸 보면 똑똑한 모델이라고 생각해요.
 
 ## 자주 묻는 질문
 
