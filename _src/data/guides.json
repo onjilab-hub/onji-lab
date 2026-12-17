@@ -1,5 +1,14 @@
 [
  {
+  "slug": "muse-video2",
+  "title": "메타 Muse Video 2 활용 4가지 프롬프트 (Higgsfield)",
+  "date": "2026-12-17",
+  "category": "AI 영상",
+  "summary": "",
+  "ready": false,
+  "label": "Muse Video 2"
+ },
+ {
   "slug": "bungeoppang-game",
   "title": "프롬프트 2개로 내 붕어빵 장사 게임 만들기 (GPT-6.3 Astra × 힉스필드)",
   "date": "2026-12-15",
