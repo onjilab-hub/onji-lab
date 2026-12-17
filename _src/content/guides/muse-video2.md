@@ -17,15 +17,11 @@ tools: Higgsfield (Muse Video 2)
 
 💡 프롬프트는 <b>짧게, 영어로</b>. 대사만 한국어로 따옴표 안에 적어요.
 
-💡 내 사진은 <b>얼굴이 또렷한 실제 사진 1장</b>이면 돼요. 남자라면 woman·her·she를 man·his·he로 바꿔요.
+💡 내 사진은 <b>얼굴이 또렷한 실제 사진 1장</b>이면 돼요.
 
 ## 1. AI 영상과 자막, 화면 요소를 한 번에
 
-화면에 나올 글자와 대사를 적으면 자막·화면 요소까지 같이 만들어 줘요.
-
 ### 90년대 길거리 인터뷰
-
-<b>내 사진</b> · 가로 16:9 · 12초
 
 <figure class="gvid"><img src="@/interview.webp" alt="90년대 TV 뉴스 길거리 인터뷰 결과" loading="lazy"><figcaption>자막, 화면 글자, 방송국 로고까지 한 번에 나왔어요</figcaption></figure>
 
@@ -37,8 +33,6 @@ Korean TV street interview in Apgujeong, Seoul, summer 1998. The picture looks l
 
 ### 미국 토크쇼 게스트
 
-<b>내 사진</b> · 세로 9:16 · 10초
-
 <figure class="gvid" style="max-width:300px"><img src="@/talkshow.webp" alt="미국 토크쇼 게스트로 나온 결과" loading="lazy"><figcaption>프로그램 이름과 영어 자막도 적은 대로 나와요</figcaption></figure>
 
 ```txt
@@ -49,8 +43,6 @@ Shot on a late-night American TV talk show called "[NIGHT OWL LIVE]", the show n
 
 ### 비 오는 버스 정류장, 우는 연기
 
-<b>내 사진</b> · 세로 9:16 · 15초
-
 <figure class="gvid" style="max-width:300px"><img src="@/cry.webp" alt="비 오는 버스 정류장에서 통화하다 우는 장면" loading="lazy"><figcaption>대사 한 줄과 감정만 적었어요</figcaption></figure>
 
 ```txt
@@ -58,8 +50,6 @@ Night, heavy rain, a bus stop in Seoul. The woman from the reference photos is o
 ```
 
 ### 큰 새를 타고 출근 (POV)
-
-<b>내 사진</b> · 가로 16:9 · 10초
 
 <figure class="gvid"><img src="@/pov.webp" alt="큰 흰 새를 타고 도시 위를 나는 시점 영상" loading="lazy"><figcaption>Shot 1, Shot 2로 나눠 적으면 한 영상 안에서 장면이 바뀌어요</figcaption></figure>
 
@@ -93,8 +83,6 @@ Regrade this video in a Ricoh GR positive film look: rich contrast, deep shadows
 
 <b>따라 할 릴스</b> → <b>내 원본 영상</b> 순서로 넣어요. (최대 5개, 각 4초 이상, 합계 30초 이하)
 
-제가 넣은 것: 릴스 앞 12초 + 원본 영상 4개(4.5초씩) · 세로 9:16 · 20초
-
 <figure class="gvid"><img src="@/style.webp" alt="보여 준 릴스와 Muse가 만든 릴스 비교" loading="lazy"><figcaption>왼쪽 보여 준 릴스, 오른쪽 Muse 결과</figcaption></figure>
 
 ```txt
@@ -103,7 +91,7 @@ Make a 20-second Instagram Reel in the same editing style as the first video (ti
 
 💡 괄호 안에 <b>따라 할 요소</b>(제목, 번호 라벨, 자막, 빠른 컷)를 적으면 배치까지 따라 해요.
 
-보여 드린 결과는 한 번의 시도로 뽑힌 결과물인데 솔직히 완벽하진 않았어요. 마음에 들 때까지 자막, 효과음 등을 몇 번 더 수정하셔야 해요. 그래도 한 번에 이 정도로 스타일을 복제하는 걸 보면 똑똑한 모델이라고 생각해요.
+위 결과는 한 번 만에 뽑은 거예요. 자막·효과음은 마음에 들 때까지 몇 번 더 손봐야 하지만, 한 번에 이 정도로 스타일을 따라 하는 걸 보면 확실히 똑똑한 모델이에요.
 
 ## 자주 묻는 질문
 
