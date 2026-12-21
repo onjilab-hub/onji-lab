@@ -1,5 +1,14 @@
 [
  {
+  "slug": "claude-reel-style",
+  "title": "클로드 릴스 편집 3탄: 내 스타일 추가하기",
+  "date": "2026-12-21",
+  "category": "AI 영상",
+  "summary": "",
+  "ready": false,
+  "label": "클로드 편집 · 스타일 추가"
+ },
+ {
   "slug": "muse-video2",
   "title": "메타 Muse Video 2 활용 4가지 프롬프트 (Higgsfield)",
   "date": "2026-12-17",
