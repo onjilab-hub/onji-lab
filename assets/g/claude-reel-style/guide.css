@@ -1,0 +1,15 @@
+/* 3탄 가이드 전용: 움직이는 스타일 가이드 창, 접힌 프롬프트 */
+.gwin{aspect-ratio:3/2;overflow:hidden;border-radius:12px;border:1px solid var(--hair);background:#F7F5F2}
+.gvid .gwin img{border:0;border-radius:0;background:none;animation:gdown 13s linear infinite}
+@keyframes gdown{0%,9%{transform:translateY(0)}86%,100%{transform:translateY(-60.22%)}}
+@media(prefers-reduced-motion:reduce){.gwin{overflow-y:auto}.gvid .gwin img{animation:none}}
+.pshort .code pre{max-height:10.4em;overflow:hidden}
+.pshort .code::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;border-radius:0 0 14px 14px;background:linear-gradient(rgba(31,33,30,0),#1F211E 85%);pointer-events:none}
+.pshort input:checked~.code pre{max-height:none}
+.pshort input:checked~.code::after{display:none}
+.pmore{display:inline-block;margin:-4px 0 4px;font-size:14px;font-weight:700;color:#555;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.pmore .b,.pshort input:checked~.pmore .a{display:none}
+.pshort input:checked~.pmore .b{display:inline}
+.body .code pre{padding-right:76px;word-break:keep-all;overflow-wrap:anywhere}
+.body :not(pre)>code{background:var(--soft);border-radius:6px;padding:1px 6px;font-size:.92em;white-space:nowrap}
+.nw{white-space:nowrap}
