@@ -32,6 +32,8 @@ tools: Claude 데스크톱 앱
 
 Claude 앱 <b>Code</b> 탭에서 편집 폴더를 연 채팅에 아래 프롬프트를 복사해서 보내요. Claude가 작업할 규칙을 추가하는 거예요.
 
+<figure><img src="@/step1-chat.png" alt="Claude 앱 채팅 입력창에 프롬프트를 붙여 넣은 화면. 입력창 아래에 편집 폴더 이름이 빨간 네모로 표시되어 있음" loading="lazy"><figcaption>입력창 아래에 내 편집 폴더 이름이 보이는 채팅에 넣어요. (화면은 예시)</figcaption></figure>
+
 📋 처음 한 번 보내는 프롬프트
 
 <div class="pshort">
@@ -106,6 +108,8 @@ Claude 앱 <b>Code</b> 탭에서 편집 폴더를 연 채팅에 아래 프롬프
 
 1. 따라 하고 싶은 영상을 `레퍼런스` 폴더에 넣거나 채팅에 올려요.
 2. 편집할 원본 소스는 `촬영본` 폴더에 넣어요.
+    <span class="shots"><img src="@/step2-folders.png" alt="편집 폴더 안의 레퍼런스 폴더와 촬영본 폴더가 빨간 네모로 표시된 화면" loading="lazy"></span>
+    <span class="shotnote">편집 폴더 안 모습이에요. (예시)</span>
 3. 아래 문장을 보내요. 괄호 자리에는 원본 소스를 넣은 폴더 이름을 넣어요.
 
 📋 새 스타일로 만들 때 보내는 문장
