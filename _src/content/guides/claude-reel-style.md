@@ -32,7 +32,7 @@ tools: Claude 데스크톱 앱
 
 Claude 앱 <b>Code</b> 탭에서 편집 폴더를 연 채팅에 아래 프롬프트를 복사해서 보내요. Claude가 작업할 규칙을 추가하는 거예요.
 
-<figure><img src="@/step1-chat.png" alt="Claude 앱 채팅 입력창에 프롬프트를 붙여 넣은 화면. 입력창 아래에 편집 폴더 이름이 빨간 네모로 표시되어 있음" loading="lazy"><figcaption>입력창 아래에 내 편집 폴더 이름이 보이는 채팅에 넣어요. (화면은 예시)</figcaption></figure>
+<figure><img src="@/step1-input.png" alt="Claude 앱 채팅 입력창에 프롬프트를 붙여 넣은 화면. 입력창 아래에 편집 폴더 이름이 빨간 네모로 표시되어 있음" loading="lazy"><figcaption>입력창 아래에 내 편집 폴더 이름이 보이는 채팅에 넣어요. (화면은 예시)</figcaption></figure>
 
 📋 처음 한 번 보내는 프롬프트
 
