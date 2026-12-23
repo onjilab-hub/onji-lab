@@ -7,7 +7,7 @@ tools: Claude 데스크톱 앱, Dreamina CLI (Seedance 2.6)
 
 소스 폴더를 고르고 영상을 만들어 달라고 말해요. 기획, 프롬프트, 생성은 Claude가 하고 나는 <b>승인만</b> 하면 돼요.
 
-👉 드리미나 바로가기: <b>[전용 링크 자리]</b>
+👉 [드리미나 바로가기](https://dreamina.capcut.com/sv2/ZSGtLbuHb/)
 </callout>
 
 <link rel="stylesheet" href="@/guide.css">
@@ -103,4 +103,4 @@ Windows CMD: curl.exe -fsSLO https://dreamina.capcut.com/canvas-cli/install.bat 
 | 하나만 고치고 싶어요 | 룩03만 다시 만들어줘. 걷는 속도를 더 느리게. |
 | 옷이 사진과 달라요 | 룩05 옷이 의상05 이미지와 달라. 색이랑 소재를 맞춰서 다시 만들어줘. |
 
-👉 드리미나 바로가기: <b>[전용 링크 자리]</b>
+👉 [드리미나 바로가기](https://dreamina.capcut.com/sv2/ZSGtLbuHb/)
