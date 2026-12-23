@@ -12,13 +12,44 @@
     "status": "진행중"
   },
   {
+    "id": "dreamina-cli",
+    "brand": "Dreamina",
+    "title": "Seedance 2.0 영상 최대 10번 무료",
+    "until": "",
+    "code": "",
+    "link": "https://dreamina.capcut.com/sv2/ZSGtLbuHb/",
+    "note": "이 링크로 드리미나 웹에 가입하거나 로그인하면 유료 멤버십 없이도 Seedance 2.0 영상을 최대 10번 무료로 만들 수 있어요. 유료 회원은 Claude에서 Dreamina CLI를 이용하면 Seedance 2.5 영상(편당 5초, 720p)을 5개 더 무료로 만들 수 있어요.",
+    "guide": "dreamina-cli",
+    "date": "2026-12-23",
+    "label": "Dreamina 무료",
+    "thumb": "assets/promo/dreamina-bf.jpg",
+    "status": "진행중"
+  },
+  {
+    "id": "gentri",
+    "brand": "젠트리 AI",
+    "title": "BASIC 1개월 무료 쿠폰",
+    "until": "2027-01-31",
+    "codes": [
+      [
+        "온지랩 전용 쿠폰 코드",
+        "ONJILAB"
+      ]
+    ],
+    "link": "https://is.gd/kNBMt6",
+    "note": "클립아트코리아가 만든 젠트리 AI의 BASIC 요금제(1,800크레딧)를 1개월 무료로 쓸 수 있는 쿠폰이에요. 선착순 100명, 회원당 1회예요. 웹에서만 등록할 수 있고, 등록한 뒤 7일 안에 적용해야 해요. 결제 화면에서 0원인지 꼭 확인하세요. 무료 기간이 끝나면 정상가로 자동 결제되니, 원치 않으면 그 전에 해지하세요.",
+    "date": "2026-12-22",
+    "label": "젠트리 AI 쿠폰",
+    "thumb": "assets/promo/gentri.jpg"
+  },
+  {
     "id": "dreamina-bf",
     "brand": "Dreamina",
     "title": "블프 $5로 Seedance 2.0 7일 무제한",
-    "until": "",
+    "until": "2026-12-22",
     "code": "",
     "link": "https://dreamina.capcut.com/sv2/ZSs6947yH/",
-    "note": "드리미나 × 캡컷 블랙프라이데이 공동 프로모션이에요. $5를 내면 7일 동안 Seedance 2.0 라인업을 무제한으로 쓸 수 있어요. 캡컷 프로 이상 회원은 같은 계정으로 드리미나 웹에 로그인하면 결제 없이 Seedance 2.0 영상 생성을 최대 10회 무료로 받아요. 마감일은 링크에서 확인하세요.",
+    "note": "드리미나 × 캡컷 블랙프라이데이 공동 프로모션이에요. $5를 내면 7일 동안 Seedance 2.0 라인업을 무제한으로 쓸 수 있어요. 캡컷 프로 이상 회원은 같은 계정으로 드리미나 웹에 로그인하면 결제 없이 Seedance 2.0 영상 생성을 최대 10회 무료로 받아요.",
     "guide": "dreamina-canvas",
     "date": "2026-12-06",
     "label": "Dreamina 블프",
