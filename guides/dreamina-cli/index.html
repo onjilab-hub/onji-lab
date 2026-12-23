@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드로 AI 룩북 영상 10개 한 번에 만들기 (Dreamina Seedance 2.6) | onji.lab</title><meta name="description" content="클로드에 드리미나를 연결하고, 채팅 한 번으로 룩북 영상 10개를 만드는 방법이에요. 릴스에 나온 순서 그대로 따라 하면 돼요.">
+<meta property="og:title" content="클로드로 AI 룩북 영상 10개 한 번에 만들기 (Dreamina Seedance 2.6) | onji.lab"><meta property="og:description" content="클로드에 드리미나를 연결하고, 채팅 한 번으로 룩북 영상 10개를 만드는 방법이에요. 릴스에 나온 순서 그대로 따라 하면 돼요."><meta property="og:image" content="https://onji-lab.vercel.app/assets/profile.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>:root{--bg:#FFFFFF;--soft:#F6F5F2;--ink:#111111;--ink2:#3A3833;--mute:#8A867D;--hair:#E8E6E1;--butter:#F2E4BC;--butter-ink:#5E4A12;--forest:#3B4A3A;--forest-soft:#E3EBE1;--hot:#FBE2DE;--hot-ink:#B4321F;
+--font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:10}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.topin{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:900;font-size:19px;text-decoration:none;letter-spacing:-.02em}
+.tr{display:flex;gap:6px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:7px 12px;color:var(--ink);background:#fff}
+.pill svg{width:15px;height:15px}.pill.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.pill:hover{border-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14px;font-weight:600;border:1px solid var(--hair);background:#fff;color:var(--ink);border-radius:999px;padding:9px 18px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn:focus-visible,.tile:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+/* 1면 */
+.hero{padding:40px 24px 22px}
+.hero h1{margin:0;font-size:clamp(32px,6vw,54px);line-height:1.15;letter-spacing:-.04em;font-weight:900}
+.prof{display:flex;align-items:center;gap:12px;margin-top:18px}
+.prof img{flex:0 0 auto;border-radius:50%;border:1px solid var(--hair)}
+.prof b{display:flex;align-items:center;gap:8px;font-size:15px}.prof p{margin:2px 0 0;font-size:14.5px;color:var(--ink2);line-height:1.45}
+.live{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;letter-spacing:.05em;color:var(--ink2);border:1px solid var(--hair);border-radius:999px;padding:2px 8px}
+.live i{width:6px;height:6px;border-radius:50%;background:#2E9E5B}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{font:inherit;font-size:13.5px;font-weight:700;background:#fff;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink);white-space:nowrap}
+.tile span{font-weight:600;color:var(--mute);font-size:12px;margin-left:2px}
+.tile:hover{border-color:var(--ink)}
+.tile[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}.tile[aria-pressed="true"] span{color:#BDB9B0}
+.bar{display:flex;align-items:center;gap:12px;margin:14px 0 14px}
+
+.search{flex:1 1 auto;max-width:420px}.search input{width:100%;font:inherit;font-size:15px;padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:#fff;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:10px 14px 10px 10px;min-height:96px}
+a.card:hover{border-color:var(--ink)}
+.thumb{position:relative;flex:0 0 76px;width:76px;height:76px;border-radius:12px;overflow:hidden;background:var(--soft)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .lab{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:6px;text-align:center;font-weight:900;font-size:11px;letter-spacing:-.03em;line-height:1.2;word-break:keep-all;overflow-wrap:normal}
+.t1{background:#F2E4BC;color:#5E4A12}.t2{background:#E3EBE1;color:#2F3D2E}.t3{background:#E6E4F2;color:#38335E}.t4{background:#F7E3D7;color:#6B3417}.t5{background:#DFEDF2;color:#1F4A57}.t6{background:#FBE2DE;color:#8E2A1B}
+.ctxt{flex:1;min-width:0}
+.cm{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--mute);margin:0 0 3px}.cm .cat{color:var(--forest);font-weight:700}
+.soonb{font-size:11px;font-weight:700;color:var(--butter-ink);background:var(--butter);padding:0 7px;border-radius:999px}
+.ct{margin:0;font-size:15.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chev{flex:0 0 auto;color:#B8B4AA;font-size:18px}
+.card.soon .ct{color:var(--ink2)}
+.more{display:flex;margin:34px auto 0}
+.empty{color:var(--mute);padding:24px 0}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--forest-soft);color:var(--forest)}.tag.hot{background:var(--hot);color:var(--hot-ink)}
+/* 상세 */
+.art{padding-top:30px;padding-bottom:40px;max-width:760px}
+.back{font-size:14px;color:var(--mute);text-decoration:none}.back:hover{color:var(--ink)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:20px 0 8px}.meta .cat{color:var(--forest);font-weight:700}
+.art h1{margin:0;font-size:clamp(26px,4.4vw,36px);line-height:1.3;letter-spacing:-.03em}
+.lead{font-size:17.5px;color:var(--ink2);margin:12px 0 0}
+.tools{font-size:14px;color:var(--mute);margin:10px 0 0}
+.promo-mini{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:6px 14px 6px 8px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}.acts.big{margin-top:24px}
+.codebox{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px dashed var(--ink2);border-radius:12px;padding:8px 8px 8px 14px;margin:18px 0 0}
+.codebox code{flex:1;font-size:17px;font-weight:700;letter-spacing:.04em}
+.body{margin-top:28px;border-top:1px solid var(--hair);padding-top:8px;font-size:16.5px;line-height:1.8}
+.body h2{font-size:22px;margin:44px 0 12px;letter-spacing:-.02em;line-height:1.4}
+.body h3{font-size:18px;margin:28px 0 8px}
+.body p{margin:12px 0}.body ol,.body ul{padding-left:22px}.body li{margin:6px 0}
+.body table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0;border:1px solid var(--hair);border-radius:12px;overflow:hidden}
+.body th,.body td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--hair);vertical-align:top}.body th{background:var(--soft);font-weight:700}
+.callout{background:#FBF5E3;border:1px solid #F0E3BC;color:#3F3212;border-radius:16px;padding:14px 18px;margin:18px 0}.callout p{margin:4px 0}
+.code{position:relative;margin:14px 0}
+.code pre{margin:0;background:#1F211E;color:#EDEBE4;border-radius:14px;padding:18px;overflow-x:auto;font-size:14px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.code code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.copy{position:absolute;top:10px;right:10px;font:inherit;font-size:12.5px;font-weight:700;background:var(--butter);color:#3F3212;border:0;border-radius:999px;padding:5px 12px;cursor:pointer}
+.toggle{border:1px solid var(--hair);border-radius:14px;margin:16px 0;padding:0 16px}
+.toggle summary{cursor:pointer;font-weight:700;padding:14px 0}.toggle[open] summary{border-bottom:1px solid var(--hair)}
+.tbody{padding-bottom:8px}
+figure{margin:18px 0}figure img{max-width:100%;border-radius:12px;border:1px solid var(--hair)}
+figure.ph{height:180px;border:1px dashed #D5D1C7;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px;background:var(--soft)}
+.endcta{margin-top:48px;background:var(--soft);border-radius:20px;padding:20px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.endcta img{border-radius:50%}.endcta p{margin:0;flex:1;min-width:200px}.endcta span{font-size:13.5px;color:var(--mute)}
+.foot{margin-top:72px;border-top:1px solid var(--hair);padding:26px 0 40px;font-size:14px;color:var(--mute)}
+.fin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot p{margin:3px 0}.fl{color:var(--ink);font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:20}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.grid{grid-template-columns:1fr}}
+@media (max-width:640px){.wrap{padding:0 16px}.topin{height:56px}.hero{padding:26px 16px 16px}.hero h1{font-size:30px}
+.tiles{gap:5px}.tile{font-size:12.5px;padding:5px 10px}.tile span{font-size:11px}
+.grid{grid-template-columns:1fr;gap:8px}.card{min-height:80px;padding:8px 12px 8px 8px;gap:12px}.thumb{flex-basis:64px;width:64px;height:64px}.ct{font-size:15px}
+.search{max-width:none}.pill{padding:6px 10px;font-size:12.5px}}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;text-align:center}
+.body .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.body .pair img{width:100%;height:auto;border-radius:12px;border:1px solid var(--hair);margin:0}
+
+.dl{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.dl.hot{background:var(--hot);color:var(--hot-ink)}.dl.on{background:#e6f6ec;color:#1f8a4c}
+.dl.end{background:#eee;color:#999;text-decoration:line-through}
+.meta .dl{font-size:13px}.codelab{font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+.pill.mail .pm{letter-spacing:-.01em}
+@media(max-width:400px){.pill.mail{padding:6px 9px;font-size:12px}.pill.mail svg{width:13px;height:13px}.pill.dark{padding:6px 9px;font-size:12px}}
+.pill{white-space:nowrap}.logo{white-space:nowrap}.pill.ig .igi{display:none}
+@media(max-width:380px){.pill.ig .it,.pill.ig .arr{display:none}.pill.ig .igi{display:block;width:16px;height:16px}.pill.ig{padding:6px 8px}}
+.mmenu{position:absolute;z-index:50;background:#fff;border:1px solid var(--hair);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.14);padding:6px;display:flex;flex-direction:column;min-width:150px}
+.mmenu button,.mmenu a{appearance:none;border:0;background:none;font:inherit;text-align:left;text-decoration:none;cursor:pointer;padding:11px 14px;border-radius:10px;font-size:14px;font-weight:700;color:var(--ink)}
+.mmenu button:hover,.mmenu a:hover{background:#F3EFE4}
+.mtoast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:60;transition:opacity .4s}.mtoast.out{opacity:0}
+button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flink{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.pill.mail,.flink,.mmenu a{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.collab{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--butter);border-radius:18px;padding:18px 20px}
+.collab b{display:block;font-size:17px;letter-spacing:-.01em}.collab p{margin:2px 0 6px;font-size:14px;color:var(--ink2)}
+.collab .cmail{font-weight:800;font-size:15px;color:var(--butter-ink)}
+.cbtns{display:flex;gap:8px;flex-shrink:0}
+.cbtn{appearance:none;font-family:inherit;font-size:14px;font-weight:800;border-radius:999px;padding:11px 16px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.cbtn.dark{background:var(--ink);color:#fff}
+@media(max-width:560px){.collab{flex-direction:column;align-items:stretch;padding:16px}.cbtns .cbtn{flex:1;text-align:center}}
+.mm-h{font-size:12px;color:var(--mute);padding:8px 14px 4px;font-weight:600}
+.pill.ig .it,.pill.ig .arr{display:none}.pill.ig .igi{display:block;width:17px;height:17px}.pill.ig{padding:7px;border-radius:50%}
+
+.hero .lead2{margin:8px 0 0;font-size:15.5px;color:var(--ink2)}
+.pl{display:flex;align-items:center;gap:7px;margin-top:3px;font-size:14.5px;color:var(--ink2);white-space:nowrap}
+.pl button{appearance:none;border:0;background:none;padding:0;font:inherit;font-weight:700;cursor:pointer;color:#1D6CE0;text-decoration:underline;text-underline-offset:3px;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+@media(min-width:700px){.hero .lead2{font-size:17px;margin-top:10px}}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 22px}.vids figure{margin:0}.vids img{width:100%;aspect-ratio:9/16;border-radius:12px;display:block;background:#000;object-fit:cover}.vids figcaption{font-size:13px;line-height:1.45;margin-top:6px;color:#555}
+.shotnote{display:block;font-size:14px;line-height:1.6;color:var(--mute);margin:-2px 0 6px}.shots{display:block;margin:10px 0 8px}.shots img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:10px;border:1px solid var(--hair)}
+.sfx{display:grid;gap:10px;margin:12px 0 14px}.sfx>div{border:1px solid var(--hair);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.55}.sfx audio{display:block;width:100%;max-width:360px;height:36px;margin-top:8px}
+.sfxdl{display:inline-block;margin:2px 0 12px;padding:10px 16px;border-radius:999px;background:#111;color:#fff !important;font-weight:700;font-size:15px;text-decoration:none}
+.gvid{margin:14px 0 22px;max-width:420px}.gvid.wide{max-width:100%}.gvid img{width:100%;border-radius:12px;display:block;background:#000}.gvid figcaption{font-size:13px;margin-top:6px;color:#555}
+
+.ans{margin:12px 0 26px}.ans img{width:100%;max-width:632px;border-radius:12px;display:block;border:1px solid #e5e5e5;background:#fff}.ans figcaption{font-size:13px;margin-top:6px;color:#555}
+</style></head><body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap topin"><a class="logo" href="../../">onji.lab</a>
+<div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
+<main id="main"><article class="wrap art">
+<a class="back" href="../../">← 전체 목록</a>
+<p class="meta"><span class="cat">AI 영상</span><span>2026. 12. 23</span><span>5분</span></p>
+<h1>클로드로 AI 룩북 영상 10개 한 번에 만들기 (Dreamina Seedance 2.6)</h1><p class="lead">클로드에 드리미나를 연결하고, 채팅 한 번으로 룩북 영상 10개를 만드는 방법이에요. 릴스에 나온 순서 그대로 따라 하면 돼요.</p><p class="tools">사용 툴 · Claude 데스크톱 앱, Dreamina CLI (Seedance 2.6)</p>
+<div class="body"><aside class="callout">
+<p><b>한 번 연결해 두면 이렇게 써요</b></p>
+<p>소스 폴더를 고르고 영상을 만들어 달라고 말해요. 기획, 프롬프트, 생성은 Claude가 하고 나는 <b>승인만</b> 하면 돼요.</p>
+<p>👉 <a href="https://dreamina.capcut.com/sv2/ZSGtLbuHb/" target="_blank" rel="noopener">드리미나 바로가기</a></p>
+</aside>
+<p><link rel="stylesheet" href="../../assets/g/dreamina-cli/guide.css"></p>
+<figure class="gvid wide"><img src="../../assets/g/dreamina-cli/top.webp" alt="같은 모델이 다른 옷을 입고 파리에서 찍은 듯한 룩북 영상 10개" loading="lazy" style="border-radius:0;background:none"><figcaption>모델은 그대로, 의상만 바꿔서 만든 영상 10개 (Seedance 2.6)</figcaption></figure>
+
+<h2>🎁 드리미나 혜택</h2>
+<ul>
+<li>위 링크로 드리미나 웹에 가입하거나 로그인하면, 유료 멤버십 없이도 <b>Seedance 2.0 영상을 최대 10번 무료</b>로 만들 수 있어요.</li>
+<li>유료 회원은 Claude에서 Dreamina CLI를 이용하면 <b>Seedance 2.5 영상(편당 5초, 720p)을 5개 더 무료</b>로 만들 수 있어요.</li>
+</ul>
+<h2>✅ 시작 전에</h2>
+<ul>
+<li>Claude 데스크톱 앱과 Claude 유료 구독 (<a href="https://claude.com/download" target="_blank" rel="noopener">앱 받기</a>)</li>
+<li>드리미나 계정</li>
+<li>드리미나 크레딧. 이 가이드처럼 Seedance 2.6으로 만들 때 필요해요.</li>
+</ul>
+<h2>STEP 1. 클로드와 드리미나 연결하기</h2>
+<p>처음 한 번만 하면 돼요.</p>
+<ol>
+<li>드리미나 웹 왼쪽 메뉴에서 <b>MCP &amp; CLI</b>를 눌러요.
+    <span class="shots"><img src="../../assets/g/dreamina-cli/s1-menu.png" alt="드리미나 왼쪽 메뉴 맨 아래의 MCP & CLI" loading="lazy" style="max-width:240px"></span></li>
+<li>'Claude Code에 붙여넣기' 옆의 <b>복사</b>를 눌러요.
+    <span class="shots"><img src="../../assets/g/dreamina-cli/s1-copy.png" alt="Claude Code에 붙여넣기 칸의 복사 버튼" loading="lazy"></span></li>
+<li>Claude 앱 <b>Code</b> 탭에서 새 채팅을 열고, 붙여 넣어 보내요.
+    <span class="shots"><img src="../../assets/g/dreamina-cli/s1-paste.png" alt="복사한 명령어를 Claude 채팅창에 붙여 넣은 화면" loading="lazy"></span></li>
+<li>Claude가 설치해도 되는지 물으면 허용해요.</li>
+<li>브라우저에 로그인 창이 뜨면 드리미나 계정으로 로그인하고 권한을 승인해요.</li>
+</ol>
+<details class="toggle">
+<summary>복사 버튼이 안 보이면 이걸 붙여 넣어요</summary>
+<div class="tbody">
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>내 운영 체제에 맞는 명령어로 Dreamina CLI와 스킬을 설치하세요:
+macOS / Linux: curl -fsSL https://dreamina.capcut.com/canvas-cli/install.sh | bash
+Windows PowerShell: irm https://dreamina.capcut.com/canvas-cli/install.ps1 | iex
+Windows CMD: curl.exe -fsSLO https://dreamina.capcut.com/canvas-cli/install.bat &amp;&amp; install.bat
+설치한 후 스킬을 읽고 확인, 로그인, 권한 부여를 진행하도록 안내해 주세요
+</code></pre></div>
+<p>💡 명령어는 바뀔 수 있으니 드리미나 화면에서 복사하는 걸 추천해요.</p>
+</div>
+</details>
+<h2>STEP 2. 소스 폴더 만들기</h2>
+<p>영상에 쓸 소스를 한 폴더에 모두 넣어요.</p>
+<table>
+<thead>
+<tr>
+<th>넣을 것</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>레퍼런스 영상</td>
+<td>원하는 장소와 분위기</td>
+</tr>
+<tr>
+<td>모델 캐릭터 시트</td>
+<td>앞모습, 뒷모습, 얼굴을 한 장에 모은 이미지</td>
+</tr>
+<tr>
+<td>의상 이미지</td>
+<td>영상 하나에 한 벌씩</td>
+</tr>
+</tbody>
+</table>
+<figure><img src="../../assets/g/dreamina-cli/s2-folder.jpg" alt="레퍼런스 영상, 모델 캐릭터 시트, 의상 이미지 10벌이 들어 있는 소스 폴더" loading="lazy"><figcaption>영상 10개를 만들 때의 소스 폴더 (예시)</figcaption></figure>
+
+<p>💡 파일 이름을 <code>모델</code>, <code>의상01</code>, <code>의상02</code>처럼 지으면 나중에 고칠 영상을 말하기 쉬워요.</p>
+<h2>STEP 3. 클로드에게 작업 시키기</h2>
+<ol>
+<li><b>Code</b> 탭에서 새 채팅을 열고, 입력창 아래에서 소스 폴더를 골라요.</li>
+<li>아래 문장을 보내요. <b>[대괄호]만 내 걸로</b> 바꾸고 대괄호는 지워요.</li>
+</ol>
+<p>📋 영상을 맡길 때 보내는 문장</p>
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>이 폴더의 소스로 드리미나 CLI 써서 [파리 룩북] 영상 [10]개 만들어줘.
+같은 모델에 의상만 바꾸고 장소는 레퍼런스 느낌으로, 세로 영상으로.
+영상 모델은 Seedance 2.6으로 하고, 2.6을 못 쓰면 다른 모델로 바꾸지 말고 먼저 알려줘.
+길이와 화질은 만들기 전에 나한테 물어보고, 크레딧 쓰기 전에도 물어봐.
+</code></pre></div>
+<figure><img src="../../assets/g/dreamina-cli/s3-request.png" alt="Claude 채팅창에 룩북 영상 10개를 요청한 화면" loading="lazy"><figcaption>입력창 아래에 내 소스 폴더 이름이 보이면 돼요. (화면은 예시)</figcaption></figure>
+
+<ol start="3">
+<li>Claude가 길이와 화질을 물으면 원하는 걸 골라요.
+    <span class="shots"><img src="../../assets/g/dreamina-cli/s3-ask.png" alt="Claude가 영상 화질을 묻는 화면" loading="lazy" style="max-width:min(100%,460px)"></span></li>
+<li>쓸 크레딧을 확인하고 승인해요.
+    <span class="shots"><img src="../../assets/g/dreamina-cli/s3-approve.png" alt="Claude가 크레딧을 알려 주고 생성해도 되는지 묻는 화면" loading="lazy" style="max-width:min(100%,460px)"></span>
+    <span class="shotnote">하나를 먼저 만들어 확인한 뒤, 나머지 9개를 승인하는 화면이에요. (예시)</span></li>
+<li>드리미나 캔버스에 영상이 모두 모이면 끝이에요.</li>
+</ol>
+<figure><img src="../../assets/g/dreamina-cli/s3-canvas.jpg" alt="드리미나 캔버스에 완성된 룩북 영상 10개" loading="lazy"><figcaption>드리미나 캔버스에 모인 영상 10개</figcaption></figure>
+
+<p>💡 크레딧을 아끼려면 위 문장 끝에 <code>하나만 먼저 만들어서 보여줘.</code>를 붙여요. 마음에 들 때 나머지를 만들면 돼요.</p>
+<h2>막혔을 때</h2>
+<table>
+<thead>
+<tr>
+<th>이럴 때</th>
+<th>보낼 문장 (예시)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설치가 안 돼요</td>
+<td>드리미나 CLI 설치가 왜 안 됐는지 쉬운 말로 알려주고 다시 해줘.</td>
+</tr>
+<tr>
+<td>로그인이 안 돼요</td>
+<td>드리미나 로그인부터 다시 안내해줘.</td>
+</tr>
+<tr>
+<td>영상이 안 나와요</td>
+<td>드리미나 작업 상태를 확인하고, 다 된 영상부터 보여줘.</td>
+</tr>
+<tr>
+<td>하나만 고치고 싶어요</td>
+<td>룩03만 다시 만들어줘. 걷는 속도를 더 느리게.</td>
+</tr>
+<tr>
+<td>옷이 사진과 달라요</td>
+<td>룩05 옷이 의상05 이미지와 달라. 색이랑 소재를 맞춰서 다시 만들어줘.</td>
+</tr>
+</tbody>
+</table>
+<p>👉 <a href="https://dreamina.capcut.com/sv2/ZSGtLbuHb/" target="_blank" rel="noopener">드리미나 바로가기</a></p></div>
+<div class="endcta"><img src="../../assets/profile.jpg" alt="" width="52" height="52"><p><b>더 많은 AI 활용팁은 인스타그램에서 먼저 올라와요.</b><br><span>협업 문의 <button type="button" class="flink" data-mail="jinspringg@gmail.com">jinspringg@gmail.com</button></span></p><a class="btn light" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener">@onji.lab 팔로우</a></div>
+</article></main>
+<footer class="foot"><div class="wrap fin"><div><p class="fl">onji.lab · AI 활용팁 아카이브</p><p>협업·문의 <button type="button" class="flink" data-mail="jinspringg@gmail.com">jinspringg@gmail.com</button></p></div><p><a href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener">Instagram @onji.lab</a> · <a href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener">YouTube</a> · © 2026</p></div></footer>
+<script>function dd(s){return Math.floor((new Date(s.indexOf("T")>0?s+":00+09:00":s+"T23:59:59+09:00")-new Date())/864e5)}
+function fb(s){var t=document.createElement("textarea");t.value=s;t.setAttribute("readonly","");t.style.position="fixed";t.style.top="0";t.style.left="0";t.style.fontSize="16px";t.style.opacity="0";document.body.appendChild(t);t.select();t.setSelectionRange(0,s.length);var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();return ok}
+(function(){
+function toast(t){var e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(function(){e.remove()},1600)}
+function copy(text){var ok=function(){toast("복사했어요")},no=function(){if(fb(text))ok();else toast("길게 눌러 직접 복사해주세요")};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,no)}else no()}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(b){var c=b.parentNode.querySelector("code");if(c)copy(c.textContent.replace(/\n$/,""));return}
+  var t=e.target.closest("[data-copytext]");if(t)copy(t.getAttribute("data-copytext"))});
+var el=document.getElementById("data");if(!el)return;
+var D=JSON.parse(el.textContent),cat="",q="",PAGE=30,shown=PAGE,grid=document.getElementById("grid"),more=document.getElementById("more"),empty=document.getElementById("empty");
+var TONE={"AI 영상":"t1","AI 이미지":"t3","생산성":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function dl(e){if(e===undefined||e===null)return "";if(!e)return '<span class="dl">기한 미정</span>';var d=dd(e);return d<0?'<span class="dl end">마감</span>':'<span class="dl on">'+(d===0?"D-DAY":"D-"+d)+'</span>'}
+function card(g,n){var th=g.i?'<img src="'+esc(g.i)+'" alt="" width="76" height="76" decoding="async"'+(n<8?' fetchpriority="high"':' loading="lazy"')+'>':'<span class="lab '+(TONE[g.c]||"t1")+'">'+esc(g.l||g.c)+"</span>";
+  var inner='<div class="thumb">'+th+'</div><div class="ctxt"><div class="cm"><span class="cat">'+esc(g.c)+"</span><span>"+esc(g.d)+"</span>"+(g.r?"":'<span class="soonb">옮기는 중</span>')+(g.b?'<span class="dl on">'+esc(g.b)+'</span>':dl(g.e))+'</div><p class="ct">'+esc(g.t)+'</p></div>'+(g.r?'<span class="chev" aria-hidden="true">›</span>':"");
+  return g.r?'<a class="card" href="'+esc(g.h)+'"'+(g.x?' target="_blank" rel="noopener"':"")+'>'+inner+"</a>":'<div class="card soon">'+inner+"</div>"}
+function render(){var k=q.trim().toLowerCase(),L=D.slice().sort(function(a,b){return (a.e&&dd(a.e)<0?1:0)-(b.e&&dd(b.e)<0?1:0)}).filter(function(g){return (!cat||g.c===cat)&&(!k||(g.t+" "+g.u+" "+g.c+" "+g.l).toLowerCase().indexOf(k)>=0)});
+  grid.innerHTML=L.slice(0,shown).map(function(g,n){return card(g,n)}).join("");
+  var left=L.length-Math.min(shown,L.length);more.hidden=left<=0;more.textContent="더 보기 ("+left+")";empty.hidden=L.length>0}
+document.querySelectorAll(".tile").forEach(function(c){c.addEventListener("click",function(){cat=c.getAttribute("data-cat");shown=PAGE;document.querySelectorAll(".tile").forEach(function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});render()})});
+document.getElementById("q").addEventListener("input",function(e){q=e.target.value;shown=PAGE;render()});
+more.addEventListener("click",function(){shown+=PAGE;render()});
+render();
+})();
+
+document.querySelectorAll("[data-until]").forEach(function(el){var u=el.getAttribute("data-until"),d=dd(u);el.textContent=d<0?"마감된 혜택이에요":(el.textContent+" · "+(d===0?"D-DAY":"D-"+d));if(d<0)el.classList.add("end")});
+(function(){var M=null;function close(){if(M){M.remove();M=null}}
+function toast(t){var d=document.createElement("div");d.className="mtoast";d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.classList.add("out")},1400);setTimeout(function(){d.remove()},1800)}
+function copy(s){var done=function(){toast("이메일 주소를 복사했어요")},fail=function(){if(fb(s))done();else window.prompt("이메일 주소",s)};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(s).then(done,fail)}else fail()}
+document.addEventListener("click",function(e){var a=e.target.closest("[data-mail]");if(M&&!e.target.closest(".mmenu")){var same=a&&a===M._src;close();if(!a||same){if(same)e.preventDefault();return}}if(!a||e.target.closest(".mmenu"))return;e.preventDefault();var mail=a.getAttribute("data-mail");
+M=document.createElement("div");M.className="mmenu";M._src=a;M.innerHTML='<span class="mm-h">'+mail+'</span><button type="button">이메일 복사</button><a href="mailto:'+mail+'">이메일 보내기</a>';document.body.appendChild(M);
+var r=a.getBoundingClientRect(),w=M.offsetWidth;M.style.left=Math.max(10,Math.min(r.left+scrollX,innerWidth-w-10))+"px";M.style.top=(r.bottom+8+scrollY)+"px";
+M.querySelector("button").onclick=function(ev){ev.stopPropagation();copy(mail);close()};M.querySelector("a").onclick=function(ev){ev.stopPropagation();setTimeout(close,0)}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()})})();
+</script></body></html>

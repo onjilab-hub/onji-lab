@@ -1,0 +1,3 @@
+.body .code pre{padding-right:76px;word-break:keep-all;overflow-wrap:anywhere}
+.body :not(pre)>code{background:var(--soft);border-radius:6px;padding:1px 6px;font-size:.92em;white-space:nowrap}
+.nw{white-space:nowrap}
