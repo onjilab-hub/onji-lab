@@ -14,9 +14,11 @@ tools: Meta Muse
 
 ## 세팅 프롬프트
 
-1. 👉 [뮤즈 열기](https://muse.ai/) 후 내 인스타그램 계정을 연결해요.
-2. 아래 프롬프트를 복사해 뮤즈 채팅에 붙여 넣어요.
-3. 첫 줄의 <b>[내 계정]</b>을 내 계정 이름으로 바꾸고 보내요.
+1. 인스타그램 앱의 <b>내 프로필</b>에서, 맨 위 계정 이름 옆의 <b>파란 M 표시</b>를 눌러 뮤즈를 열어요. (PC는 [muse.ai](https://muse.ai/))
+    <span class="shots"><img src="@/s1-open.png" alt="인스타그램 프로필 맨 위, 계정 이름 오른쪽의 파란 M 표시" loading="lazy"></span>
+2. 내 인스타그램 계정을 연결해요.
+3. 아래 프롬프트를 복사해 뮤즈 채팅에 붙여 넣어요.
+4. 첫 줄의 <b>[내 계정]</b>을 내 계정 이름으로 바꾸고 보내요.
 
 <div class="pshort">
 <input type="checkbox" id="pfull" class="sr" aria-label="프롬프트 전체 보기">
