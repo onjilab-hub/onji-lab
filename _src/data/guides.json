@@ -1,5 +1,14 @@
 [
  {
+  "slug": "muse-ig-manager",
+  "title": "메타 뮤즈로 인스타 계정 매니저 만들기 (세팅 프롬프트)",
+  "date": "2026-12-30",
+  "category": "생산성",
+  "summary": "",
+  "ready": false,
+  "label": "뮤즈 계정 매니저"
+ },
+ {
   "slug": "dreamina-cli",
   "title": "클로드로 AI 룩북 영상 10개 한 번에 만들기 (Dreamina Seedance 2.6)",
   "date": "2026-12-23",
