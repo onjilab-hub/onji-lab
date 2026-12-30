@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메타 뮤즈로 인스타 계정 매니저 만들기 (세팅 프롬프트) | onji.lab</title><meta name="description" content="메타 뮤즈에 붙여 넣으면 내 인스타 계정 매니저 공간이 만들어지는 프롬프트예요. 온지랩이 실제로 쓰는 구성 그대로 담았어요.">
+<meta property="og:title" content="메타 뮤즈로 인스타 계정 매니저 만들기 (세팅 프롬프트) | onji.lab"><meta property="og:description" content="메타 뮤즈에 붙여 넣으면 내 인스타 계정 매니저 공간이 만들어지는 프롬프트예요. 온지랩이 실제로 쓰는 구성 그대로 담았어요."><meta property="og:image" content="https://onji-lab.vercel.app/assets/profile.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>:root{--bg:#FFFFFF;--soft:#F6F5F2;--ink:#111111;--ink2:#3A3833;--mute:#8A867D;--hair:#E8E6E1;--butter:#F2E4BC;--butter-ink:#5E4A12;--forest:#3B4A3A;--forest-soft:#E3EBE1;--hot:#FBE2DE;--hot-ink:#B4321F;
+--font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:8px 12px;border-radius:8px;z-index:10}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.topin{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:900;font-size:19px;text-decoration:none;letter-spacing:-.02em}
+.tr{display:flex;gap:6px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:7px 12px;color:var(--ink);background:#fff}
+.pill svg{width:15px;height:15px}.pill.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.pill:hover{border-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14px;font-weight:600;border:1px solid var(--hair);background:#fff;color:var(--ink);border-radius:999px;padding:9px 18px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn:focus-visible,.tile:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--forest);outline-offset:2px}
+/* 1면 */
+.hero{padding:40px 24px 22px}
+.hero h1{margin:0;font-size:clamp(32px,6vw,54px);line-height:1.15;letter-spacing:-.04em;font-weight:900}
+.prof{display:flex;align-items:center;gap:12px;margin-top:18px}
+.prof img{flex:0 0 auto;border-radius:50%;border:1px solid var(--hair)}
+.prof b{display:flex;align-items:center;gap:8px;font-size:15px}.prof p{margin:2px 0 0;font-size:14.5px;color:var(--ink2);line-height:1.45}
+.live{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;letter-spacing:.05em;color:var(--ink2);border:1px solid var(--hair);border-radius:999px;padding:2px 8px}
+.live i{width:6px;height:6px;border-radius:50%;background:#2E9E5B}
+.tiles{display:flex;flex-wrap:wrap;gap:6px}
+.tile{font:inherit;font-size:13.5px;font-weight:700;background:#fff;border:1px solid var(--hair);border-radius:999px;padding:6px 12px;cursor:pointer;color:var(--ink);white-space:nowrap}
+.tile span{font-weight:600;color:var(--mute);font-size:12px;margin-left:2px}
+.tile:hover{border-color:var(--ink)}
+.tile[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}.tile[aria-pressed="true"] span{color:#BDB9B0}
+.bar{display:flex;align-items:center;gap:12px;margin:14px 0 14px}
+
+.search{flex:1 1 auto;max-width:420px}.search input{width:100%;font:inherit;font-size:15px;padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:#fff;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:10px 14px 10px 10px;min-height:96px}
+a.card:hover{border-color:var(--ink)}
+.thumb{position:relative;flex:0 0 76px;width:76px;height:76px;border-radius:12px;overflow:hidden;background:var(--soft)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .lab{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:6px;text-align:center;font-weight:900;font-size:11px;letter-spacing:-.03em;line-height:1.2;word-break:keep-all;overflow-wrap:normal}
+.t1{background:#F2E4BC;color:#5E4A12}.t2{background:#E3EBE1;color:#2F3D2E}.t3{background:#E6E4F2;color:#38335E}.t4{background:#F7E3D7;color:#6B3417}.t5{background:#DFEDF2;color:#1F4A57}.t6{background:#FBE2DE;color:#8E2A1B}
+.ctxt{flex:1;min-width:0}
+.cm{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--mute);margin:0 0 3px}.cm .cat{color:var(--forest);font-weight:700}
+.soonb{font-size:11px;font-weight:700;color:var(--butter-ink);background:var(--butter);padding:0 7px;border-radius:999px}
+.ct{margin:0;font-size:15.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chev{flex:0 0 auto;color:#B8B4AA;font-size:18px}
+.card.soon .ct{color:var(--ink2)}
+.more{display:flex;margin:34px auto 0}
+.empty{color:var(--mute);padding:24px 0}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--forest-soft);color:var(--forest)}.tag.hot{background:var(--hot);color:var(--hot-ink)}
+/* 상세 */
+.art{padding-top:30px;padding-bottom:40px;max-width:760px}
+.back{font-size:14px;color:var(--mute);text-decoration:none}.back:hover{color:var(--ink)}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:20px 0 8px}.meta .cat{color:var(--forest);font-weight:700}
+.art h1{margin:0;font-size:clamp(26px,4.4vw,36px);line-height:1.3;letter-spacing:-.03em}
+.lead{font-size:17.5px;color:var(--ink2);margin:12px 0 0}
+.tools{font-size:14px;color:var(--mute);margin:10px 0 0}
+.promo-mini{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--hair);border-radius:999px;padding:6px 14px 6px 8px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}.acts.big{margin-top:24px}
+.codebox{display:flex;align-items:center;gap:8px;background:var(--soft);border:1px dashed var(--ink2);border-radius:12px;padding:8px 8px 8px 14px;margin:18px 0 0}
+.codebox code{flex:1;font-size:17px;font-weight:700;letter-spacing:.04em}
+.body{margin-top:28px;border-top:1px solid var(--hair);padding-top:8px;font-size:16.5px;line-height:1.8}
+.body h2{font-size:22px;margin:44px 0 12px;letter-spacing:-.02em;line-height:1.4}
+.body h3{font-size:18px;margin:28px 0 8px}
+.body p{margin:12px 0}.body ol,.body ul{padding-left:22px}.body li{margin:6px 0}
+.body table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0;border:1px solid var(--hair);border-radius:12px;overflow:hidden}
+.body th,.body td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--hair);vertical-align:top}.body th{background:var(--soft);font-weight:700}
+.callout{background:#FBF5E3;border:1px solid #F0E3BC;color:#3F3212;border-radius:16px;padding:14px 18px;margin:18px 0}.callout p{margin:4px 0}
+.code{position:relative;margin:14px 0}
+.code pre{margin:0;background:#1F211E;color:#EDEBE4;border-radius:14px;padding:18px;overflow-x:auto;font-size:14px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.code code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.copy{position:absolute;top:10px;right:10px;font:inherit;font-size:12.5px;font-weight:700;background:var(--butter);color:#3F3212;border:0;border-radius:999px;padding:5px 12px;cursor:pointer}
+.toggle{border:1px solid var(--hair);border-radius:14px;margin:16px 0;padding:0 16px}
+.toggle summary{cursor:pointer;font-weight:700;padding:14px 0}.toggle[open] summary{border-bottom:1px solid var(--hair)}
+.tbody{padding-bottom:8px}
+figure{margin:18px 0}figure img{max-width:100%;border-radius:12px;border:1px solid var(--hair)}
+figure.ph{height:180px;border:1px dashed #D5D1C7;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px;background:var(--soft)}
+.endcta{margin-top:48px;background:var(--soft);border-radius:20px;padding:20px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.endcta img{border-radius:50%}.endcta p{margin:0;flex:1;min-width:200px}.endcta span{font-size:13.5px;color:var(--mute)}
+.foot{margin-top:72px;border-top:1px solid var(--hair);padding:26px 0 40px;font-size:14px;color:var(--mute)}
+.fin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.foot p{margin:3px 0}.fl{color:var(--ink);font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:20}
+@media (max-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.grid{grid-template-columns:1fr}}
+@media (max-width:640px){.wrap{padding:0 16px}.topin{height:56px}.hero{padding:26px 16px 16px}.hero h1{font-size:30px}
+.tiles{gap:5px}.tile{font-size:12.5px;padding:5px 10px}.tile span{font-size:11px}
+.grid{grid-template-columns:1fr;gap:8px}.card{min-height:80px;padding:8px 12px 8px 8px;gap:12px}.thumb{flex-basis:64px;width:64px;height:64px}.ct{font-size:15px}
+.search{max-width:none}.pill{padding:6px 10px;font-size:12.5px}}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;text-align:center}
+.body .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.body .pair img{width:100%;height:auto;border-radius:12px;border:1px solid var(--hair);margin:0}
+
+.dl{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.dl.hot{background:var(--hot);color:var(--hot-ink)}.dl.on{background:#e6f6ec;color:#1f8a4c}
+.dl.end{background:#eee;color:#999;text-decoration:line-through}
+.meta .dl{font-size:13px}.codelab{font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+.pill.mail .pm{letter-spacing:-.01em}
+@media(max-width:400px){.pill.mail{padding:6px 9px;font-size:12px}.pill.mail svg{width:13px;height:13px}.pill.dark{padding:6px 9px;font-size:12px}}
+.pill{white-space:nowrap}.logo{white-space:nowrap}.pill.ig .igi{display:none}
+@media(max-width:380px){.pill.ig .it,.pill.ig .arr{display:none}.pill.ig .igi{display:block;width:16px;height:16px}.pill.ig{padding:6px 8px}}
+.mmenu{position:absolute;z-index:50;background:#fff;border:1px solid var(--hair);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.14);padding:6px;display:flex;flex-direction:column;min-width:150px}
+.mmenu button,.mmenu a{appearance:none;border:0;background:none;font:inherit;text-align:left;text-decoration:none;cursor:pointer;padding:11px 14px;border-radius:10px;font-size:14px;font-weight:700;color:var(--ink)}
+.mmenu button:hover,.mmenu a:hover{background:#F3EFE4}
+.mtoast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:60;transition:opacity .4s}.mtoast.out{opacity:0}
+button.pill{font-family:inherit;line-height:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flink{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.pill.mail,.flink,.mmenu a{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.collab{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--butter);border-radius:18px;padding:18px 20px}
+.collab b{display:block;font-size:17px;letter-spacing:-.01em}.collab p{margin:2px 0 6px;font-size:14px;color:var(--ink2)}
+.collab .cmail{font-weight:800;font-size:15px;color:var(--butter-ink)}
+.cbtns{display:flex;gap:8px;flex-shrink:0}
+.cbtn{appearance:none;font-family:inherit;font-size:14px;font-weight:800;border-radius:999px;padding:11px 16px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);text-decoration:none;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.cbtn.dark{background:var(--ink);color:#fff}
+@media(max-width:560px){.collab{flex-direction:column;align-items:stretch;padding:16px}.cbtns .cbtn{flex:1;text-align:center}}
+.mm-h{font-size:12px;color:var(--mute);padding:8px 14px 4px;font-weight:600}
+.pill.ig .it,.pill.ig .arr{display:none}.pill.ig .igi{display:block;width:17px;height:17px}.pill.ig{padding:7px;border-radius:50%}
+
+.hero .lead2{margin:8px 0 0;font-size:15.5px;color:var(--ink2)}
+.pl{display:flex;align-items:center;gap:7px;margin-top:3px;font-size:14.5px;color:var(--ink2);white-space:nowrap}
+.pl button{appearance:none;border:0;background:none;padding:0;font:inherit;font-weight:700;cursor:pointer;color:#1D6CE0;text-decoration:underline;text-underline-offset:3px;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+@media(min-width:700px){.hero .lead2{font-size:17px;margin-top:10px}}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 22px}.vids figure{margin:0}.vids img{width:100%;aspect-ratio:9/16;border-radius:12px;display:block;background:#000;object-fit:cover}.vids figcaption{font-size:13px;line-height:1.45;margin-top:6px;color:#555}
+.shotnote{display:block;font-size:14px;line-height:1.6;color:var(--mute);margin:-2px 0 6px}.shots{display:block;margin:10px 0 8px}.shots img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:10px;border:1px solid var(--hair)}
+.sfx{display:grid;gap:10px;margin:12px 0 14px}.sfx>div{border:1px solid var(--hair);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.55}.sfx audio{display:block;width:100%;max-width:360px;height:36px;margin-top:8px}
+.sfxdl{display:inline-block;margin:2px 0 12px;padding:10px 16px;border-radius:999px;background:#111;color:#fff !important;font-weight:700;font-size:15px;text-decoration:none}
+.gvid{margin:14px 0 22px;max-width:420px}.gvid.wide{max-width:100%}.gvid img{width:100%;border-radius:12px;display:block;background:#000}.gvid figcaption{font-size:13px;margin-top:6px;color:#555}
+
+.ans{margin:12px 0 26px}.ans img{width:100%;max-width:632px;border-radius:12px;display:block;border:1px solid #e5e5e5;background:#fff}.ans figcaption{font-size:13px;margin-top:6px;color:#555}
+</style></head><body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap topin"><a class="logo" href="../../">onji.lab</a>
+<div class="tr"><a class="pill ig" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg><span class="it">Instagram</span><svg class="arr" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 13 13 7M8 7h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a class="pill ig yt" href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener" aria-label="YouTube"><svg class="igi" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="5" width="15" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.6 7.9v4.7l4-2.35z" fill="currentColor"/></svg></a></div></div></header>
+<main id="main"><article class="wrap art">
+<a class="back" href="../../">← 전체 목록</a>
+<p class="meta"><span class="cat">생산성</span><span>2026. 12. 30</span><span>6분</span></p>
+<h1>메타 뮤즈로 인스타 계정 매니저 만들기 (세팅 프롬프트)</h1><p class="lead">메타 뮤즈에 붙여 넣으면 내 인스타 계정 매니저 공간이 만들어지는 프롬프트예요. 온지랩이 실제로 쓰는 구성 그대로 담았어요.</p><p class="tools">사용 툴 · Meta Muse</p>
+<div class="body"><aside class="callout">
+<p><b>세팅해 두면 이렇게 써요</b></p>
+<p>소재 찾기부터 캡션, 게시, DM, 성과 분석까지 <b>탭 7개</b>로 관리해요. 게시물은 <b>내가 승인해야만</b> 올라가요.</p>
+</aside>
+<p><link rel="stylesheet" href="../../assets/g/muse-ig-manager/guide.css"></p>
+<figure><img src="../../assets/g/muse-ig-manager/top.jpg" alt="뮤즈에 만든 인스타 계정 매니저 공간. 탭 7개와 팔로워 수가 보이는 화면" loading="lazy"><figcaption>온지랩이 쓰고 있는 계정 매니저 화면</figcaption></figure>
+
+<h2>세팅 프롬프트</h2>
+<ol>
+<li>인스타그램 앱의 <b>내 프로필</b>에서, 맨 위 계정 이름 옆의 <b>파란 M 표시</b>를 눌러 뮤즈를 열어요. (PC는 <a href="https://muse.ai/" target="_blank" rel="noopener">muse.ai</a>)
+    <span class="shots"><img src="../../assets/g/muse-ig-manager/s1-open.png" alt="인스타그램 프로필 맨 위, 계정 이름 오른쪽의 파란 M 표시" loading="lazy"></span></li>
+<li>내 인스타그램 계정을 연결해요.</li>
+<li>아래 프롬프트를 복사해 뮤즈 채팅에 붙여 넣어요.</li>
+<li>첫 줄의 <b>[내 계정]</b>을 내 계정 이름으로 바꾸고 보내요.</li>
+</ol>
+<div class="pshort">
+<input type="checkbox" id="pfull" class="sr" aria-label="프롬프트 전체 보기">
+<div class="code"><button type="button" class="copy" data-copy>복사</button><pre><code>내 인스타그램 계정 <mark>[내 계정]</mark>을 운영하는 계정 매니저 공간을 만들어줘.
+업무 순서대로 탭을 배치해줘.
+
+1. 대시보드 (홈)
+- 팔로워 수와 주간/월간 요약 전환 (최근 7일 vs 전주, 최근 30일 지표, 가이드형 vs 광고형 평균, 팔로워 활동 시간)
+- 콘텐츠 캘린더: 날짜마다 올린 게시물이 조회수와 함께 작게 보이고, 예정 게시물도 표시
+- 대시보드는 주간·월간 요약과 캘린더만으로 구성해줘
+
+2. 소재·리서치
+- 소재 후보 5개를 매주 월·수 오전 10시에 자동으로 새로 뽑아줘
+- 후보마다 근거 레퍼런스 링크와 확인된 지표(조회수·댓글수)를 반드시 붙여줘. 확인 안 된 수치는 쓰지 마.
+- 채택하면 날짜를 골라 캘린더 계획으로 넣고, 반려하면 이유를 기록해서 다음 후보에 반영해줘
+- 직접 소재 추가 기능: 내가 넣은 소재는 자동 업데이트 때 교체되지 않게 하고, 맞는 레퍼런스를 찾아 링크와 지표를 붙여줘
+- 인스타그램에 저장한 게시물은 인스타그램 미리보기(공식 임베드)처럼 실제 콘텐츠가 보이게 정리하고, '소재로 추가'로 후보로 넘길 수 있게 해줘
+
+3. 제작 패키지
+- 채택한 소재마다 스크립트 초안, 인스타그램 캡션, 자동 DM 문구를 만들어줘
+- 내 계정 기존 캡션 8~12개를 읽고 말투(어미·줄바꿈·훅·DM 유도 습관)를 학습해서 내가 쓴 것처럼 작성해줘
+- 초안은 내가 고쳐 저장하고 복사할 수 있게 해줘
+
+4. 크로스포스트
+- 인스타그램 게시 후 페이스북·스레드로 올리는 승인 큐를 만들어줘. 게시는 반드시 내 승인을 받은 뒤에만 해.
+- 최근 게시물 목록에서 버튼 하나로 준비되게 해줘. 영상·제목·캡션을 다시 입력하게 하지 마.
+- 페이스북: 영상 직접 업로드, 캡션은 인스타 원문 그대로, 해시태그는 총 5개 이내로 보충/정리
+- 스레드: 친근한 말투로 새로 쓰고 인스타그램 링크로 유도
+- 캡션 속 자동 DM 유도 멘트는 인스타그램 게시물로 유도하는 안내문+링크로 교체하고, 교체 내역을 승인 카드에 표시해줘
+- 라이선스 음원 릴스는 영상 파일을 가져올 수 없을 수 있으니, 그 상태를 카드에 표시하고 원본 파일 첨부나 영상 없이 게시 중 고를 수 있게 해줘
+
+5. DM 관리
+- 답변이 필요한 DM을 협업 제안·문의·기타로 분류해서 정리해줘
+- 탭 배지로 건수를 알려주고, 협업 DM은 협업 기록으로 옮길 수 있게 해줘
+- DM을 읽으려면 인스타그램 메시지 연결이 필요하니, 연결 상태를 화면에 표시해줘
+
+6. 게시물 분석
+- 게시물별로 분석하되, 기본 화면은 한 문장 결론 + 3파트 요약만 보여줘:
+  1) 막힌 곳 2) 살릴 것 3) 바꿀 것 (성공 기준 포함)
+- 각 파트는 2~3줄로 짧게 쓰고, 깊은 분석은 접어서 펼쳐볼 수 있게 해줘
+- 깊은 분석에서는 메타 인사이트(첫 3초 스킵률, 평균 시청 시간/길이, 저장·댓글·공유율, 팔로우 전환, 비팔로워 비중, 유입 경로)와 훅 문장·댓글 패턴을 읽고, 내 비슷한 게시물과 다른 계정 레퍼런스까지 비교해줘
+- 수치 나열이 아니라 '그래서 다음에 뭘 바꿀지'가 중심이어야 해
+- 표현은 일상적인 말로 쓰고, 문장은 중간에 잘리지 않게 끝까지 표시해줘
+
+7. 주간 운영
+- 금요일 성과 리뷰도 게시물 분석과 같은 3파트 요약(막힌 곳/살릴 것/바꿀 것)으로 보여줘
+- 비슷한 계정 주간 동향, 프로필 링크·바이오 점검, 협업 문의 단가·일정 기록
+- 금요일 아침에 자동으로 돌아가게 해줘 (저장 레퍼런스 정리 → 동향·프로필 점검 → 성과 리뷰 순서)
+
+운영 규칙:
+- 숫자는 매일 아침 자동 갱신하고, 새로고침 버튼도 넣어줘
+- 게시물 목록은 첫 페이지만 읽지 말고 끝까지 읽어서 과거 게시물이 사라지지 않게 누적해줘
+- DM 키워드가 있는 게시물은 인스타그램 시리즈로 묶지 마 (자동 DM이 안 감)
+- 어떤 게시도 내 승인 없이 올리지 마</code></pre></div>
+<label for="pfull" class="pmore"><span class="a">전체 보기</span><span class="b">접기</span></label>
+</div>
+
+<p>💡 복사 버튼을 누르면 접힌 부분까지 전부 복사돼요.</p>
+<h2>탭별로 하는 일</h2>
+<table>
+<thead>
+<tr>
+<th>탭</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="nw">1. 대시보드</span></td>
+<td>주간·월간 요약, 콘텐츠 캘린더</td>
+</tr>
+<tr>
+<td><span class="nw">2. 소재·리서치</span></td>
+<td>매주 월·수 소재 후보 5개와 근거 레퍼런스</td>
+</tr>
+<tr>
+<td><span class="nw">3. 제작 패키지</span></td>
+<td>내 말투로 스크립트, 캡션, DM 초안</td>
+</tr>
+<tr>
+<td><span class="nw">4. 크로스포스트</span></td>
+<td>페이스북·스레드 게시 준비</td>
+</tr>
+<tr>
+<td><span class="nw">5. DM 관리</span></td>
+<td>답할 DM을 협업·문의·기타로 분류</td>
+</tr>
+<tr>
+<td><span class="nw">6. 게시물 분석</span></td>
+<td>막힌 곳, 살릴 것, 바꿀 것</td>
+</tr>
+<tr>
+<td><span class="nw">7. 주간 운영</span></td>
+<td>금요일 성과 리뷰, 비슷한 계정 동향</td>
+</tr>
+</tbody>
+</table>
+<h2>쓰면서 맞추기</h2>
+<ul>
+<li>DM 관리까지 쓰려면 <b>인스타그램 메시지 연결</b>도 해 주세요. (뮤즈 앱 왼쪽 위 메뉴 → Connectors → Instagram Messages)</li>
+<li>소재 후보가 마음에 안 들면 <b>반려 이유</b>를 남겨요. 다음 후보부터 반영돼요.</li>
+<li>계정마다 활동 시간, DM 키워드, 콘텐츠 방향이 달라요. 처음 세팅한 뒤 내 계정에 맞게 바꿔 달라고 하세요.</li>
+</ul></div>
+<div class="endcta"><img src="../../assets/profile.jpg" alt="" width="52" height="52"><p><b>더 많은 AI 활용팁은 인스타그램에서 먼저 올라와요.</b><br><span>협업 문의 <button type="button" class="flink" data-mail="jinspringg@gmail.com">jinspringg@gmail.com</button></span></p><a class="btn light" href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener">@onji.lab 팔로우</a></div>
+</article></main>
+<footer class="foot"><div class="wrap fin"><div><p class="fl">onji.lab · AI 활용팁 아카이브</p><p>협업·문의 <button type="button" class="flink" data-mail="jinspringg@gmail.com">jinspringg@gmail.com</button></p></div><p><a href="https://www.instagram.com/onji.lab/" target="_blank" rel="noopener">Instagram @onji.lab</a> · <a href="https://www.youtube.com/@onjilab" target="_blank" rel="noopener">YouTube</a> · © 2026</p></div></footer>
+<script>function dd(s){return Math.floor((new Date(s.indexOf("T")>0?s+":00+09:00":s+"T23:59:59+09:00")-new Date())/864e5)}
+function fb(s){var t=document.createElement("textarea");t.value=s;t.setAttribute("readonly","");t.style.position="fixed";t.style.top="0";t.style.left="0";t.style.fontSize="16px";t.style.opacity="0";document.body.appendChild(t);t.select();t.setSelectionRange(0,s.length);var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();return ok}
+(function(){
+function toast(t){var e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(function(){e.remove()},1600)}
+function copy(text){var ok=function(){toast("복사했어요")},no=function(){if(fb(text))ok();else toast("길게 눌러 직접 복사해주세요")};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,no)}else no()}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-copy]");if(b){var c=b.parentNode.querySelector("code");if(c)copy(c.textContent.replace(/\n$/,""));return}
+  var t=e.target.closest("[data-copytext]");if(t)copy(t.getAttribute("data-copytext"))});
+var el=document.getElementById("data");if(!el)return;
+var D=JSON.parse(el.textContent),cat="",q="",PAGE=30,shown=PAGE,grid=document.getElementById("grid"),more=document.getElementById("more"),empty=document.getElementById("empty");
+var TONE={"AI 영상":"t1","AI 이미지":"t3","생산성":"t2","이커머스":"t4","음성":"t5","할인소식":"t6"};
+function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function dl(e){if(e===undefined||e===null)return "";if(!e)return '<span class="dl">기한 미정</span>';var d=dd(e);return d<0?'<span class="dl end">마감</span>':'<span class="dl on">'+(d===0?"D-DAY":"D-"+d)+'</span>'}
+function card(g,n){var th=g.i?'<img src="'+esc(g.i)+'" alt="" width="76" height="76" decoding="async"'+(n<8?' fetchpriority="high"':' loading="lazy"')+'>':'<span class="lab '+(TONE[g.c]||"t1")+'">'+esc(g.l||g.c)+"</span>";
+  var inner='<div class="thumb">'+th+'</div><div class="ctxt"><div class="cm"><span class="cat">'+esc(g.c)+"</span><span>"+esc(g.d)+"</span>"+(g.r?"":'<span class="soonb">옮기는 중</span>')+(g.b?'<span class="dl on">'+esc(g.b)+'</span>':dl(g.e))+'</div><p class="ct">'+esc(g.t)+'</p></div>'+(g.r?'<span class="chev" aria-hidden="true">›</span>':"");
+  return g.r?'<a class="card" href="'+esc(g.h)+'"'+(g.x?' target="_blank" rel="noopener"':"")+'>'+inner+"</a>":'<div class="card soon">'+inner+"</div>"}
+function render(){var k=q.trim().toLowerCase(),L=D.slice().sort(function(a,b){return (a.e&&dd(a.e)<0?1:0)-(b.e&&dd(b.e)<0?1:0)}).filter(function(g){return (!cat||g.c===cat)&&(!k||(g.t+" "+g.u+" "+g.c+" "+g.l).toLowerCase().indexOf(k)>=0)});
+  grid.innerHTML=L.slice(0,shown).map(function(g,n){return card(g,n)}).join("");
+  var left=L.length-Math.min(shown,L.length);more.hidden=left<=0;more.textContent="더 보기 ("+left+")";empty.hidden=L.length>0}
+document.querySelectorAll(".tile").forEach(function(c){c.addEventListener("click",function(){cat=c.getAttribute("data-cat");shown=PAGE;document.querySelectorAll(".tile").forEach(function(x){x.setAttribute("aria-pressed",x===c?"true":"false")});render()})});
+document.getElementById("q").addEventListener("input",function(e){q=e.target.value;shown=PAGE;render()});
+more.addEventListener("click",function(){shown+=PAGE;render()});
+render();
+})();
+
+document.querySelectorAll("[data-until]").forEach(function(el){var u=el.getAttribute("data-until"),d=dd(u);el.textContent=d<0?"마감된 혜택이에요":(el.textContent+" · "+(d===0?"D-DAY":"D-"+d));if(d<0)el.classList.add("end")});
+(function(){var M=null;function close(){if(M){M.remove();M=null}}
+function toast(t){var d=document.createElement("div");d.className="mtoast";d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.classList.add("out")},1400);setTimeout(function(){d.remove()},1800)}
+function copy(s){var done=function(){toast("이메일 주소를 복사했어요")},fail=function(){if(fb(s))done();else window.prompt("이메일 주소",s)};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(s).then(done,fail)}else fail()}
+document.addEventListener("click",function(e){var a=e.target.closest("[data-mail]");if(M&&!e.target.closest(".mmenu")){var same=a&&a===M._src;close();if(!a||same){if(same)e.preventDefault();return}}if(!a||e.target.closest(".mmenu"))return;e.preventDefault();var mail=a.getAttribute("data-mail");
+M=document.createElement("div");M.className="mmenu";M._src=a;M.innerHTML='<span class="mm-h">'+mail+'</span><button type="button">이메일 복사</button><a href="mailto:'+mail+'">이메일 보내기</a>';document.body.appendChild(M);
+var r=a.getBoundingClientRect(),w=M.offsetWidth;M.style.left=Math.max(10,Math.min(r.left+scrollX,innerWidth-w-10))+"px";M.style.top=(r.bottom+8+scrollY)+"px";
+M.querySelector("button").onclick=function(ev){ev.stopPropagation();copy(mail);close()};M.querySelector("a").onclick=function(ev){ev.stopPropagation();setTimeout(close,0)}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()})})();
+</script></body></html>
